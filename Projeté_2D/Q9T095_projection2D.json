@@ -1,0 +1,5122 @@
+{
+  "uniprot_id": "Q9T095",
+  "type": "transmembranaire",
+  "source_pdb": {
+    "fichier_pdb": "Q9T095.pdb",
+    "version_af_detectee": "Inconnue (nom simplifié)",
+    "date_header_pdb": "01-AUG-25",
+    "titre_pdb": "ALPHAFOLD MONOMER V2.0 PREDICTION FOR OLIGOPEPTIDE TRANSPORTER 6 (Q9T095)"
+  },
+  "conventions_et_unites": {
+    "unite_spatiale": "Angstrom (A)",
+    "repere_2d": "Projection orthogonale sur (axe_ecran_x, axe_ecran_y). profondeur_z croit vers la camera (z_over > z_under).",
+    "codes_regions_loc": "I = Intracellulaire (bas, y<0), O = Extracellulaire (haut, y>0), M = Membrane, LIBRE = Chaine soluble, FERMETURE = Arche virtuelle",
+    "codes_regions_loc_raw": "Code CCTOP brut conserve (S -> O, L -> M, T -> voisin I/O)",
+    "signe_croisement": "+1 = croisement droitier (right-handed), -1 = croisement gaucher (left-handed)",
+    "param_t": "Position relative de l intersection le long du segment [0.0 = resi_start, 1.0 = resi_end]"
+  },
+  "alphaknot_reference": {
+    "knot_type": "5_2",
+    "category": "AF4",
+    "knot_range": "",
+    "plddt_core": "90.4"
+  },
+  "simplifications_3d": {
+    "nb_residus_pdb_initial": 736,
+    "nb_residus_tronques_nter": 13,
+    "nb_residus_tronques_cter": 0,
+    "nb_helices_detectees": 34,
+    "nb_atomes_spires_retires": 358,
+    "nb_sommets_kmt_retires": 149,
+    "nb_sommets_squelette_final": 220,
+    "fermeture_virtuelle_ajoutee": true,
+    "methode_fermeture": "2_directions_independantes",
+    "noeud_proba_3d": "5_2",
+    "freq_noeud_proba_3d": 0.84,
+    "spectre_fermetures_3d": {
+      "5_2": 0.84,
+      "3_1": 0.055,
+      "det=37": 0.03,
+      "0_1": 0.02,
+      "5_1": 0.015,
+      "det=15": 0.01,
+      "det=47": 0.005,
+      "det=39": 0.005,
+      "det=27": 0.005,
+      "det=33": 0.005,
+      "det=11": 0.005,
+      "det=21": 0.005
+    }
+  },
+  "projection_retenue": {
+    "index_angle": 47,
+    "azimut_z_deg": 16.92,
+    "inclinaison_deg": 0.0,
+    "vecteur_camera_prof": [
+      0.95671,
+      -0.29104,
+      0.0
+    ],
+    "axe_ecran_x": [
+      0.29104,
+      0.95671,
+      -0.0
+    ],
+    "axe_ecran_y": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nb_croisements_total": 81,
+    "nb_croisements_internes": 71,
+    "nb_croisements_fermeture": 10,
+    "distance_min_entre_croisements_2d_A": 0.211,
+    "distance_min_croisements_internes_2d_A": 0.211
+  },
+  "topologie_gauss": {
+    "nb_passages": 162,
+    "gauss_code_standard": "+1 +2 +3 -1 -2 -3 -4 -5 -6 -7 -8 -9 -10 +4 -11 -12 +13 -14 -15 -16 -17 -18 -19 -20 -21 -22 -23 +24 +25 +11 +5 +10 -26 -27 -28 -29 +30 +31 -32 +33 +34 -35 +36 +37 +38 -39 +9 +6 +40 +41 +42 +43 +44 +45 -43 -46 -47 -48 +48 +47 +46 +49 +14 +50 +51 -52 +20 +21 +53 +23 +54 +55 -55 -54 -56 +56 +22 -53 -57 +58 +59 -60 -61 +62 -50 +17 -63 +64 -64 -65 +18 -51 -58 +66 -67 -25 -24 -68 -66 -59 -62 -13 -69 -70 -71 -42 -45 -44 -72 -73 -37 -38 -41 +71 -49 +15 +16 -74 -75 +75 +74 +63 +65 +19 +52 +57 +68 +67 +60 +61 +12 +69 +70 -40 +7 +8 +39 +76 -76 -30 -31 -77 -78 -34 -33 -79 +77 -80 -81 -36 +73 +72 +35 +81 +80 +78 +79 +32 +29 +28 +27 +26",
+    "gauss_code_signe": "O1- O2+ O3- U1- U2+ U3- U4+ U5- U6+ U7- U8+ U9- U10+ O4+ U11- U12- O13+ U14+ U15+ U16- U17- U18+ U19+ U20- U21+ U22+ U23- O24- O25+ O11- O5- O10+ U26- U27+ U28- U29+ O30+ O31- U32- O33- O34+ U35+ O36+ O37- O38+ U39+ O9- O6+ O40+ O41- O42+ O43- O44- O45+ U43- U46+ U47- U48+ O48+ O47- O46+ O49+ O14+ O50+ O51- U52+ O20- O21+ O53- O23- O54+ O55- U55- U54+ U56- O56- O22+ U53- U57- O58+ O59- U60+ U61- O62+ U50+ O17- U63+ O64- U64- U65- O18+ U51- U58+ O66- U67+ U25+ U24- U68- U66- U59- U62+ U13+ U69+ U70- U71+ U42+ U45+ U44- U72+ U73- U37- U38+ U41- O71+ U49+ O15+ O16- U74+ U75- O75- O74+ O63+ O65- O19+ O52+ O57- O68- O67+ O60+ O61- O12- O69+ O70- U40+ O7- O8+ O39+ O76- U76- U30+ U31- U77+ U78- U34+ U33- U79+ O77+ U80- U81+ U36+ O73- O72+ O35+ O81+ O80- O78- O79+ O32- O29+ O28- O27+ O26-"
+  },
+  "contraintes_membranaires": {
+    "helices_tm_residuels_cctop": [
+      [
+        43,
+        62
+      ],
+      [
+        68,
+        87
+      ],
+      [
+        116,
+        137
+      ],
+      [
+        148,
+        169
+      ],
+      [
+        211,
+        232
+      ],
+      [
+        257,
+        272
+      ],
+      [
+        282,
+        303
+      ],
+      [
+        358,
+        379
+      ],
+      [
+        412,
+        433
+      ],
+      [
+        444,
+        465
+      ],
+      [
+        525,
+        546
+      ],
+      [
+        571,
+        586
+      ],
+      [
+        597,
+        617
+      ],
+      [
+        645,
+        664
+      ],
+      [
+        678,
+        699
+      ]
+    ],
+    "codes_cctop_speciaux": [],
+    "y_membrane_bas": -13.499,
+    "y_membrane_haut": 11.2006,
+    "z_membrane_bas_3d": -13.499,
+    "z_membrane_haut_3d": 11.2006,
+    "nb_sommets_io_dans_membrane_2d": 29,
+    "nb_sommets_io_dans_membrane_3d": 29,
+    "nb_segments_contraints_2d": 68,
+    "segments_non_libres_2d": [
+      {
+        "index_segment": 12,
+        "resi_start": 43,
+        "resi_end": 48,
+        "loc_raw": "M",
+        "x_start": -1.5846,
+        "y_start": -13.794,
+        "x_end": -2.7614,
+        "y_end": -8.7096
+      },
+      {
+        "index_segment": 13,
+        "resi_start": 48,
+        "resi_end": 52,
+        "loc_raw": "M",
+        "x_start": -2.7614,
+        "y_start": -8.7096,
+        "x_end": -4.2054,
+        "y_end": -3.3994
+      },
+      {
+        "index_segment": 14,
+        "resi_start": 52,
+        "resi_end": 56,
+        "loc_raw": "M",
+        "x_start": -4.2054,
+        "y_start": -3.3994,
+        "x_end": -5.5438,
+        "y_end": 1.7264
+      },
+      {
+        "index_segment": 15,
+        "resi_start": 56,
+        "resi_end": 62,
+        "loc_raw": "M",
+        "x_start": -5.5438,
+        "y_start": 1.7264,
+        "x_end": -6.7675,
+        "y_end": 6.8439
+      },
+      {
+        "index_segment": 19,
+        "resi_start": 68,
+        "resi_end": 73,
+        "loc_raw": "M",
+        "x_start": -8.3633,
+        "y_start": -0.8408,
+        "x_end": -7.9972,
+        "y_end": -9.3299
+      },
+      {
+        "index_segment": 20,
+        "resi_start": 73,
+        "resi_end": 77,
+        "loc_raw": "M",
+        "x_start": -7.9972,
+        "y_start": -9.3299,
+        "x_end": -10.3391,
+        "y_end": -13.3391
+      },
+      {
+        "index_segment": 21,
+        "resi_start": 77,
+        "resi_end": 81,
+        "loc_raw": "M",
+        "x_start": -10.3391,
+        "y_start": -13.3391,
+        "x_end": -11.4582,
+        "y_end": -17.4563
+      },
+      {
+        "index_segment": 22,
+        "resi_start": 81,
+        "resi_end": 87,
+        "loc_raw": "M",
+        "x_start": -11.4582,
+        "y_start": -17.4563,
+        "x_end": -10.553,
+        "y_end": -21.0491
+      },
+      {
+        "index_segment": 29,
+        "resi_start": 116,
+        "resi_end": 121,
+        "loc_raw": "M",
+        "x_start": -1.0294,
+        "y_start": -15.0738,
+        "x_end": -0.1497,
+        "y_end": -9.2629
+      },
+      {
+        "index_segment": 30,
+        "resi_start": 121,
+        "resi_end": 125,
+        "loc_raw": "M",
+        "x_start": -0.1497,
+        "y_start": -9.2629,
+        "x_end": -0.0731,
+        "y_end": -3.442
+      },
+      {
+        "index_segment": 31,
+        "resi_start": 125,
+        "resi_end": 129,
+        "loc_raw": "M",
+        "x_start": -0.0731,
+        "y_start": -3.442,
+        "x_end": 3.662,
+        "y_end": 5.0412
+      },
+      {
+        "index_segment": 32,
+        "resi_start": 129,
+        "resi_end": 133,
+        "loc_raw": "M",
+        "x_start": 3.662,
+        "y_start": 5.0412,
+        "x_end": 4.6226,
+        "y_end": 12.4175
+      },
+      {
+        "index_segment": 33,
+        "resi_start": 133,
+        "resi_end": 137,
+        "loc_raw": "M",
+        "x_start": 4.6226,
+        "y_start": 12.4175,
+        "x_end": 4.2323,
+        "y_end": 15.3724
+      },
+      {
+        "index_segment": 38,
+        "resi_start": 148,
+        "resi_end": 153,
+        "loc_raw": "M",
+        "x_start": 10.5232,
+        "y_start": 12.2776,
+        "x_end": 10.8963,
+        "y_end": 7.5067
+      },
+      {
+        "index_segment": 39,
+        "resi_start": 153,
+        "resi_end": 157,
+        "loc_raw": "M",
+        "x_start": 10.8963,
+        "y_start": 7.5067,
+        "x_end": 11.6115,
+        "y_end": 2.6128
+      },
+      {
+        "index_segment": 40,
+        "resi_start": 157,
+        "resi_end": 161,
+        "loc_raw": "M",
+        "x_start": 11.6115,
+        "y_start": 2.6128,
+        "x_end": 13.8563,
+        "y_end": -2.8635
+      },
+      {
+        "index_segment": 41,
+        "resi_start": 161,
+        "resi_end": 165,
+        "loc_raw": "M",
+        "x_start": 13.8563,
+        "y_start": -2.8635,
+        "x_end": 16.9645,
+        "y_end": -8.0322
+      },
+      {
+        "index_segment": 42,
+        "resi_start": 165,
+        "resi_end": 169,
+        "loc_raw": "M",
+        "x_start": 16.9645,
+        "y_start": -8.0322,
+        "x_end": 16.9343,
+        "y_end": -10.5856
+      },
+      {
+        "index_segment": 56,
+        "resi_start": 211,
+        "resi_end": 216,
+        "loc_raw": "M",
+        "x_start": -20.3089,
+        "y_start": -15.831,
+        "x_end": -21.9545,
+        "y_end": -10.216
+      },
+      {
+        "index_segment": 57,
+        "resi_start": 216,
+        "resi_end": 220,
+        "loc_raw": "M",
+        "x_start": -21.9545,
+        "y_start": -10.216,
+        "x_end": -23.5149,
+        "y_end": -4.5669
+      },
+      {
+        "index_segment": 58,
+        "resi_start": 220,
+        "resi_end": 224,
+        "loc_raw": "M",
+        "x_start": -23.5149,
+        "y_start": -4.5669,
+        "x_end": -23.5535,
+        "y_end": 2.1928
+      },
+      {
+        "index_segment": 59,
+        "resi_start": 224,
+        "resi_end": 228,
+        "loc_raw": "M",
+        "x_start": -23.5535,
+        "y_start": 2.1928,
+        "x_end": -25.1893,
+        "y_end": 6.3793
+      },
+      {
+        "index_segment": 60,
+        "resi_start": 228,
+        "resi_end": 232,
+        "loc_raw": "M",
+        "x_start": -25.1893,
+        "y_start": 6.3793,
+        "x_end": -24.0393,
+        "y_end": 6.8141
+      },
+      {
+        "index_segment": 70,
+        "resi_start": 257,
+        "resi_end": 262,
+        "loc_raw": "M",
+        "x_start": -14.0023,
+        "y_start": 11.2006,
+        "x_end": -18.8474,
+        "y_end": 4.8855
+      },
+      {
+        "index_segment": 71,
+        "resi_start": 262,
+        "resi_end": 266,
+        "loc_raw": "M",
+        "x_start": -18.8474,
+        "y_start": 4.8855,
+        "x_end": -17.6294,
+        "y_end": -0.7992
+      },
+      {
+        "index_segment": 72,
+        "resi_start": 266,
+        "resi_end": 272,
+        "loc_raw": "M",
+        "x_start": -17.6294,
+        "y_start": -0.7992,
+        "x_end": -11.7071,
+        "y_end": 0.1762
+      },
+      {
+        "index_segment": 78,
+        "resi_start": 282,
+        "resi_end": 287,
+        "loc_raw": "M",
+        "x_start": -3.9544,
+        "y_start": -8.6811,
+        "x_end": -4.3707,
+        "y_end": -3.0301
+      },
+      {
+        "index_segment": 79,
+        "resi_start": 287,
+        "resi_end": 291,
+        "loc_raw": "M",
+        "x_start": -4.3707,
+        "y_start": -3.0301,
+        "x_end": -4.9417,
+        "y_end": 2.6386
+      },
+      {
+        "index_segment": 80,
+        "resi_start": 291,
+        "resi_end": 295,
+        "loc_raw": "M",
+        "x_start": -4.9417,
+        "y_start": 2.6386,
+        "x_end": -5.7919,
+        "y_end": 8.1881
+      },
+      {
+        "index_segment": 81,
+        "resi_start": 295,
+        "resi_end": 299,
+        "loc_raw": "M",
+        "x_start": -5.7919,
+        "y_start": 8.1881,
+        "x_end": -5.1956,
+        "y_end": 12.8217
+      },
+      {
+        "index_segment": 82,
+        "resi_start": 299,
+        "resi_end": 303,
+        "loc_raw": "M",
+        "x_start": -5.1956,
+        "y_start": 12.8217,
+        "x_end": -4.8296,
+        "y_end": 15.792
+      },
+      {
+        "index_segment": 99,
+        "resi_start": 358,
+        "resi_end": 363,
+        "loc_raw": "M",
+        "x_start": 1.2399,
+        "y_start": 14.506,
+        "x_end": 5.6463,
+        "y_end": 10.2785
+      },
+      {
+        "index_segment": 100,
+        "resi_start": 363,
+        "resi_end": 367,
+        "loc_raw": "M",
+        "x_start": 5.6463,
+        "y_start": 10.2785,
+        "x_end": 9.4583,
+        "y_end": 5.5496
+      },
+      {
+        "index_segment": 101,
+        "resi_start": 367,
+        "resi_end": 371,
+        "loc_raw": "M",
+        "x_start": 9.4583,
+        "y_start": 5.5496,
+        "x_end": 12.5798,
+        "y_end": 0.371
+      },
+      {
+        "index_segment": 102,
+        "resi_start": 371,
+        "resi_end": 375,
+        "loc_raw": "M",
+        "x_start": 12.5798,
+        "y_start": 0.371,
+        "x_end": 14.3093,
+        "y_end": -5.1088
+      },
+      {
+        "index_segment": 103,
+        "resi_start": 375,
+        "resi_end": 379,
+        "loc_raw": "M",
+        "x_start": 14.3093,
+        "y_start": -5.1088,
+        "x_end": 14.6716,
+        "y_end": -7.8873
+      },
+      {
+        "index_segment": 116,
+        "resi_start": 412,
+        "resi_end": 417,
+        "loc_raw": "M",
+        "x_start": 20.3908,
+        "y_start": -15.3789,
+        "x_end": 20.9423,
+        "y_end": -9.0537
+      },
+      {
+        "index_segment": 117,
+        "resi_start": 417,
+        "resi_end": 421,
+        "loc_raw": "M",
+        "x_start": 20.9423,
+        "y_start": -9.0537,
+        "x_end": 21.2735,
+        "y_end": -3.0616
+      },
+      {
+        "index_segment": 118,
+        "resi_start": 421,
+        "resi_end": 425,
+        "loc_raw": "M",
+        "x_start": 21.2735,
+        "y_start": -3.0616,
+        "x_end": 21.3164,
+        "y_end": 2.8413
+      },
+      {
+        "index_segment": 119,
+        "resi_start": 425,
+        "resi_end": 429,
+        "loc_raw": "M",
+        "x_start": 21.3164,
+        "y_start": 2.8413,
+        "x_end": 21.1784,
+        "y_end": 8.8007
+      },
+      {
+        "index_segment": 120,
+        "resi_start": 429,
+        "resi_end": 433,
+        "loc_raw": "M",
+        "x_start": 21.1784,
+        "y_start": 8.8007,
+        "x_end": 21.6525,
+        "y_end": 11.775
+      },
+      {
+        "index_segment": 126,
+        "resi_start": 444,
+        "resi_end": 449,
+        "loc_raw": "M",
+        "x_start": 23.0625,
+        "y_start": 8.6414,
+        "x_end": 20.7167,
+        "y_end": 4.4301
+      },
+      {
+        "index_segment": 127,
+        "resi_start": 449,
+        "resi_end": 453,
+        "loc_raw": "M",
+        "x_start": 20.7167,
+        "y_start": 4.4301,
+        "x_end": 18.2338,
+        "y_end": 0.0086
+      },
+      {
+        "index_segment": 128,
+        "resi_start": 453,
+        "resi_end": 457,
+        "loc_raw": "M",
+        "x_start": 18.2338,
+        "y_start": 0.0086,
+        "x_end": 14.5538,
+        "y_end": -4.5963
+      },
+      {
+        "index_segment": 129,
+        "resi_start": 457,
+        "resi_end": 461,
+        "loc_raw": "M",
+        "x_start": 14.5538,
+        "y_start": -4.5963,
+        "x_end": 9.3489,
+        "y_end": -7.2277
+      },
+      {
+        "index_segment": 130,
+        "resi_start": 461,
+        "resi_end": 465,
+        "loc_raw": "M",
+        "x_start": 9.3489,
+        "y_start": -7.2277,
+        "x_end": 6.9412,
+        "y_end": -8.9476
+      },
+      {
+        "index_segment": 152,
+        "resi_start": 525,
+        "resi_end": 530,
+        "loc_raw": "M",
+        "x_start": 9.2531,
+        "y_start": -14.8772,
+        "x_end": 7.5724,
+        "y_end": -9.2483
+      },
+      {
+        "index_segment": 153,
+        "resi_start": 530,
+        "resi_end": 534,
+        "loc_raw": "M",
+        "x_start": 7.5724,
+        "y_start": -9.2483,
+        "x_end": 5.5073,
+        "y_end": -3.9226
+      },
+      {
+        "index_segment": 154,
+        "resi_start": 534,
+        "resi_end": 538,
+        "loc_raw": "M",
+        "x_start": 5.5073,
+        "y_start": -3.9226,
+        "x_end": 3.0321,
+        "y_end": 1.5552
+      },
+      {
+        "index_segment": 155,
+        "resi_start": 538,
+        "resi_end": 542,
+        "loc_raw": "M",
+        "x_start": 3.0321,
+        "y_start": 1.5552,
+        "x_end": 0.3721,
+        "y_end": 6.7786
+      },
+      {
+        "index_segment": 156,
+        "resi_start": 542,
+        "resi_end": 546,
+        "loc_raw": "M",
+        "x_start": 0.3721,
+        "y_start": 6.7786,
+        "x_end": -0.7805,
+        "y_end": 9.4866
+      },
+      {
+        "index_segment": 166,
+        "resi_start": 571,
+        "resi_end": 576,
+        "loc_raw": "M",
+        "x_start": -1.5338,
+        "y_start": 14.4712,
+        "x_end": 3.3452,
+        "y_end": 17.0736
+      },
+      {
+        "index_segment": 167,
+        "resi_start": 576,
+        "resi_end": 580,
+        "loc_raw": "M",
+        "x_start": 3.3452,
+        "y_start": 17.0736,
+        "x_end": 8.286,
+        "y_end": 19.558
+      },
+      {
+        "index_segment": 168,
+        "resi_start": 580,
+        "resi_end": 586,
+        "loc_raw": "M",
+        "x_start": 8.286,
+        "y_start": 19.558,
+        "x_end": 12.1237,
+        "y_end": 22.2072
+      },
+      {
+        "index_segment": 173,
+        "resi_start": 597,
+        "resi_end": 602,
+        "loc_raw": "M",
+        "x_start": 9.5184,
+        "y_start": 18.9751,
+        "x_end": 11.6541,
+        "y_end": 11.5511
+      },
+      {
+        "index_segment": 174,
+        "resi_start": 602,
+        "resi_end": 606,
+        "loc_raw": "M",
+        "x_start": 11.6541,
+        "y_start": 11.5511,
+        "x_end": 12.009,
+        "y_end": 5.547
+      },
+      {
+        "index_segment": 175,
+        "resi_start": 606,
+        "resi_end": 610,
+        "loc_raw": "M",
+        "x_start": 12.009,
+        "y_start": 5.547,
+        "x_end": 11.3008,
+        "y_end": -0.4447
+      },
+      {
+        "index_segment": 176,
+        "resi_start": 610,
+        "resi_end": 614,
+        "loc_raw": "M",
+        "x_start": 11.3008,
+        "y_start": -0.4447,
+        "x_end": 10.3509,
+        "y_end": -5.4721
+      },
+      {
+        "index_segment": 177,
+        "resi_start": 614,
+        "resi_end": 617,
+        "loc_raw": "M",
+        "x_start": 10.3509,
+        "y_start": -5.4721,
+        "x_end": 9.8552,
+        "y_end": -6.7592
+      },
+      {
+        "index_segment": 188,
+        "resi_start": 645,
+        "resi_end": 650,
+        "loc_raw": "M",
+        "x_start": -10.5002,
+        "y_start": 7.6622,
+        "x_end": -12.4286,
+        "y_end": 2.2566
+      },
+      {
+        "index_segment": 189,
+        "resi_start": 650,
+        "resi_end": 654,
+        "loc_raw": "M",
+        "x_start": -12.4286,
+        "y_start": 2.2566,
+        "x_end": -13.169,
+        "y_end": -3.5782
+      },
+      {
+        "index_segment": 190,
+        "resi_start": 654,
+        "resi_end": 658,
+        "loc_raw": "M",
+        "x_start": -13.169,
+        "y_start": -3.5782,
+        "x_end": -13.4702,
+        "y_end": -9.3542
+      },
+      {
+        "index_segment": 191,
+        "resi_start": 658,
+        "resi_end": 664,
+        "loc_raw": "M",
+        "x_start": -13.4702,
+        "y_start": -9.3542,
+        "x_end": -13.7057,
+        "y_end": -13.8877
+      },
+      {
+        "index_segment": 197,
+        "resi_start": 678,
+        "resi_end": 683,
+        "loc_raw": "M",
+        "x_start": -13.1209,
+        "y_start": -13.499,
+        "x_end": -14.669,
+        "y_end": -9.0968
+      },
+      {
+        "index_segment": 198,
+        "resi_start": 683,
+        "resi_end": 687,
+        "loc_raw": "M",
+        "x_start": -14.669,
+        "y_start": -9.0968,
+        "x_end": -16.5635,
+        "y_end": -5.0245
+      },
+      {
+        "index_segment": 199,
+        "resi_start": 687,
+        "resi_end": 691,
+        "loc_raw": "M",
+        "x_start": -16.5635,
+        "y_start": -5.0245,
+        "x_end": -18.3343,
+        "y_end": -0.7606
+      },
+      {
+        "index_segment": 200,
+        "resi_start": 691,
+        "resi_end": 695,
+        "loc_raw": "M",
+        "x_start": -18.3343,
+        "y_start": -0.7606,
+        "x_end": -20.1912,
+        "y_end": 3.5909
+      },
+      {
+        "index_segment": 201,
+        "resi_start": 695,
+        "resi_end": 699,
+        "loc_raw": "M",
+        "x_start": -20.1912,
+        "y_start": 3.5909,
+        "x_end": -21.0924,
+        "y_end": 5.6418
+      }
+    ]
+  },
+  "coords_2d": [
+    {
+      "index_point": 0,
+      "resi": 14,
+      "x": 3.6985,
+      "y": -37.1674,
+      "profondeur_z": 10.6544,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 55.19
+    },
+    {
+      "index_point": 1,
+      "resi": 18,
+      "x": 3.4422,
+      "y": -29.9997,
+      "profondeur_z": 10.1382,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 81.69
+    },
+    {
+      "index_point": 2,
+      "resi": 20,
+      "x": 4.705,
+      "y": -24.0423,
+      "profondeur_z": 12.2866,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 83.94
+    },
+    {
+      "index_point": 3,
+      "resi": 21,
+      "x": -0.9639,
+      "y": -21.877,
+      "profondeur_z": 10.0026,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 85.72
+    },
+    {
+      "index_point": 4,
+      "resi": 28,
+      "x": -3.2984,
+      "y": -24.5814,
+      "profondeur_z": 5.2349,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 86.53
+    },
+    {
+      "index_point": 5,
+      "resi": 30,
+      "x": 1.1617,
+      "y": -29.7915,
+      "profondeur_z": 0.6541,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 89.5
+    },
+    {
+      "index_point": 6,
+      "resi": 32,
+      "x": 2.7401,
+      "y": -30.2889,
+      "profondeur_z": -6.1226,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 90.62
+    },
+    {
+      "index_point": 7,
+      "resi": 34,
+      "x": 5.5254,
+      "y": -30.349,
+      "profondeur_z": -11.5681,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 89.38
+    },
+    {
+      "index_point": 8,
+      "resi": 36,
+      "x": 1.5734,
+      "y": -28.5499,
+      "profondeur_z": -15.2523,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 91.31
+    },
+    {
+      "index_point": 9,
+      "resi": 38,
+      "x": 3.2276,
+      "y": -22.4374,
+      "profondeur_z": -16.4062,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 92.62
+    },
+    {
+      "index_point": 10,
+      "resi": 40,
+      "x": 1.6479,
+      "y": -20.3258,
+      "profondeur_z": -21.6167,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 92.94
+    },
+    {
+      "index_point": 11,
+      "resi": 42,
+      "x": -2.8321,
+      "y": -17.5504,
+      "profondeur_z": -22.2306,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 94.31
+    },
+    {
+      "index_point": 12,
+      "resi": 43,
+      "x": -1.5846,
+      "y": -13.794,
+      "profondeur_z": -20.6181,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.17
+    },
+    {
+      "index_point": 13,
+      "resi": 48,
+      "x": -2.7614,
+      "y": -8.7096,
+      "profondeur_z": -18.2599,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 97.38
+    },
+    {
+      "index_point": 14,
+      "resi": 52,
+      "x": -4.2054,
+      "y": -3.3994,
+      "profondeur_z": -15.874,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.28
+    },
+    {
+      "index_point": 15,
+      "resi": 56,
+      "x": -5.5438,
+      "y": 1.7264,
+      "profondeur_z": -13.1999,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.28
+    },
+    {
+      "index_point": 16,
+      "resi": 62,
+      "x": -6.7675,
+      "y": 6.8439,
+      "profondeur_z": -10.3562,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 88.06
+    },
+    {
+      "index_point": 17,
+      "resi": 63,
+      "x": -6.8701,
+      "y": 11.675,
+      "profondeur_z": -8.303,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 86.69
+    },
+    {
+      "index_point": 18,
+      "resi": 67,
+      "x": -9.391,
+      "y": 7.0477,
+      "profondeur_z": -4.2885,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 61.78
+    },
+    {
+      "index_point": 19,
+      "resi": 68,
+      "x": -8.3633,
+      "y": -0.8408,
+      "profondeur_z": -5.7423,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 79.73
+    },
+    {
+      "index_point": 20,
+      "resi": 73,
+      "x": -7.9972,
+      "y": -9.3299,
+      "profondeur_z": -8.6306,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.03
+    },
+    {
+      "index_point": 21,
+      "resi": 77,
+      "x": -10.3391,
+      "y": -13.3391,
+      "profondeur_z": -12.4153,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.73
+    },
+    {
+      "index_point": 22,
+      "resi": 81,
+      "x": -11.4582,
+      "y": -17.4563,
+      "profondeur_z": -17.5968,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.06
+    },
+    {
+      "index_point": 23,
+      "resi": 87,
+      "x": -10.553,
+      "y": -21.0491,
+      "profondeur_z": -22.2875,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.97
+    },
+    {
+      "index_point": 24,
+      "resi": 88,
+      "x": -11.7306,
+      "y": -24.3471,
+      "profondeur_z": -25.0376,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 90.81
+    },
+    {
+      "index_point": 25,
+      "resi": 106,
+      "x": -3.2287,
+      "y": -24.2735,
+      "profondeur_z": -25.9371,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 89.25
+    },
+    {
+      "index_point": 26,
+      "resi": 110,
+      "x": -6.4706,
+      "y": -23.7859,
+      "profondeur_z": -17.5949,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 93.75
+    },
+    {
+      "index_point": 27,
+      "resi": 111,
+      "x": -2.3316,
+      "y": -22.5656,
+      "profondeur_z": -13.1265,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 94.5
+    },
+    {
+      "index_point": 28,
+      "resi": 115,
+      "x": -2.1014,
+      "y": -21.0301,
+      "profondeur_z": -12.747,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.31
+    },
+    {
+      "index_point": 29,
+      "resi": 116,
+      "x": -1.0294,
+      "y": -15.0738,
+      "profondeur_z": -11.9039,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 97.05
+    },
+    {
+      "index_point": 30,
+      "resi": 121,
+      "x": -0.1497,
+      "y": -9.2629,
+      "profondeur_z": -10.9474,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.52
+    },
+    {
+      "index_point": 31,
+      "resi": 125,
+      "x": -0.0731,
+      "y": -3.442,
+      "profondeur_z": -9.4741,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.08
+    },
+    {
+      "index_point": 32,
+      "resi": 129,
+      "x": 3.662,
+      "y": 5.0412,
+      "profondeur_z": -7.5691,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 89.88
+    },
+    {
+      "index_point": 33,
+      "resi": 133,
+      "x": 4.6226,
+      "y": 12.4175,
+      "profondeur_z": -8.8443,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.84
+    },
+    {
+      "index_point": 34,
+      "resi": 137,
+      "x": 4.2323,
+      "y": 15.3724,
+      "profondeur_z": -8.7905,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.75
+    },
+    {
+      "index_point": 35,
+      "resi": 138,
+      "x": 2.4968,
+      "y": 20.5459,
+      "profondeur_z": -9.6907,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 91.33
+    },
+    {
+      "index_point": 36,
+      "resi": 145,
+      "x": 7.299,
+      "y": 21.8732,
+      "profondeur_z": -15.8652,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 82.75
+    },
+    {
+      "index_point": 37,
+      "resi": 147,
+      "x": 9.5241,
+      "y": 16.895,
+      "profondeur_z": -18.9422,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 88.44
+    },
+    {
+      "index_point": 38,
+      "resi": 148,
+      "x": 10.5232,
+      "y": 12.2776,
+      "profondeur_z": -17.883,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.8
+    },
+    {
+      "index_point": 39,
+      "resi": 153,
+      "x": 10.8963,
+      "y": 7.5067,
+      "profondeur_z": -14.3262,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.36
+    },
+    {
+      "index_point": 40,
+      "resi": 157,
+      "x": 11.6115,
+      "y": 2.6128,
+      "profondeur_z": -10.7355,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.89
+    },
+    {
+      "index_point": 41,
+      "resi": 161,
+      "x": 13.8563,
+      "y": -2.8635,
+      "profondeur_z": -7.3182,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.98
+    },
+    {
+      "index_point": 42,
+      "resi": 165,
+      "x": 16.9645,
+      "y": -8.0322,
+      "profondeur_z": -4.0591,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.28
+    },
+    {
+      "index_point": 43,
+      "resi": 169,
+      "x": 16.9343,
+      "y": -10.5856,
+      "profondeur_z": -1.384,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.31
+    },
+    {
+      "index_point": 44,
+      "resi": 170,
+      "x": 14.3676,
+      "y": -13.9825,
+      "profondeur_z": -0.2277,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 89.38
+    },
+    {
+      "index_point": 45,
+      "resi": 174,
+      "x": 10.3363,
+      "y": -16.6478,
+      "profondeur_z": 2.0666,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 91.31
+    },
+    {
+      "index_point": 46,
+      "resi": 180,
+      "x": 3.8905,
+      "y": -16.5129,
+      "profondeur_z": 6.6522,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 90.56
+    },
+    {
+      "index_point": 47,
+      "resi": 181,
+      "x": -0.5164,
+      "y": -12.9398,
+      "profondeur_z": 3.8266,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 93.11
+    },
+    {
+      "index_point": 48,
+      "resi": 186,
+      "x": -4.869,
+      "y": -16.3927,
+      "profondeur_z": -0.1337,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 93.09
+    },
+    {
+      "index_point": 49,
+      "resi": 190,
+      "x": -8.1029,
+      "y": -20.3278,
+      "profondeur_z": -3.2516,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 90.86
+    },
+    {
+      "index_point": 50,
+      "resi": 196,
+      "x": -10.8019,
+      "y": -23.9719,
+      "profondeur_z": -6.7474,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 86.98
+    },
+    {
+      "index_point": 51,
+      "resi": 198,
+      "x": -14.2229,
+      "y": -30.1529,
+      "profondeur_z": -3.1425,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 69.75
+    },
+    {
+      "index_point": 52,
+      "resi": 200,
+      "x": -19.178,
+      "y": -32.2814,
+      "profondeur_z": -1.0341,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 57.88
+    },
+    {
+      "index_point": 53,
+      "resi": 205,
+      "x": -21.847,
+      "y": -25.4161,
+      "profondeur_z": 1.3293,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 84.44
+    },
+    {
+      "index_point": 54,
+      "resi": 206,
+      "x": -18.0633,
+      "y": -23.0478,
+      "profondeur_z": -2.4038,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 87.2
+    },
+    {
+      "index_point": 55,
+      "resi": 210,
+      "x": -18.3792,
+      "y": -21.5274,
+      "profondeur_z": -2.3039,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 88.77
+    },
+    {
+      "index_point": 56,
+      "resi": 211,
+      "x": -20.3089,
+      "y": -15.831,
+      "profondeur_z": -2.9347,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.69
+    },
+    {
+      "index_point": 57,
+      "resi": 216,
+      "x": -21.9545,
+      "y": -10.216,
+      "profondeur_z": -3.5559,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.95
+    },
+    {
+      "index_point": 58,
+      "resi": 220,
+      "x": -23.5149,
+      "y": -4.5669,
+      "profondeur_z": -3.7111,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.14
+    },
+    {
+      "index_point": 59,
+      "resi": 224,
+      "x": -23.5535,
+      "y": 2.1928,
+      "profondeur_z": -2.4472,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 89.22
+    },
+    {
+      "index_point": 60,
+      "resi": 228,
+      "x": -25.1893,
+      "y": 6.3793,
+      "profondeur_z": -1.9792,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 86.44
+    },
+    {
+      "index_point": 61,
+      "resi": 232,
+      "x": -24.0393,
+      "y": 6.8141,
+      "profondeur_z": 2.4264,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 87.09
+    },
+    {
+      "index_point": 62,
+      "resi": 233,
+      "x": -19.3822,
+      "y": 5.2651,
+      "profondeur_z": 4.3402,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 87.25
+    },
+    {
+      "index_point": 63,
+      "resi": 235,
+      "x": -22.209,
+      "y": 7.4588,
+      "profondeur_z": 9.9451,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 89.88
+    },
+    {
+      "index_point": 64,
+      "resi": 236,
+      "x": -22.9012,
+      "y": 11.4622,
+      "profondeur_z": 15.296,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 91.02
+    },
+    {
+      "index_point": 65,
+      "resi": 243,
+      "x": -26.2376,
+      "y": 16.9666,
+      "profondeur_z": 17.4568,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 89.02
+    },
+    {
+      "index_point": 66,
+      "resi": 245,
+      "x": -19.1401,
+      "y": 20.6589,
+      "profondeur_z": 19.2812,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 92.56
+    },
+    {
+      "index_point": 67,
+      "resi": 250,
+      "x": -16.9664,
+      "y": 15.5378,
+      "profondeur_z": 17.1361,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 93.59
+    },
+    {
+      "index_point": 68,
+      "resi": 253,
+      "x": -16.5021,
+      "y": 14.4405,
+      "profondeur_z": 16.4337,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 93.45
+    },
+    {
+      "index_point": 69,
+      "resi": 256,
+      "x": -12.6902,
+      "y": 15.5021,
+      "profondeur_z": 10.3821,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 89.38
+    },
+    {
+      "index_point": 70,
+      "resi": 257,
+      "x": -14.0023,
+      "y": 11.2006,
+      "profondeur_z": 16.195,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.14
+    },
+    {
+      "index_point": 71,
+      "resi": 262,
+      "x": -18.8474,
+      "y": 4.8855,
+      "profondeur_z": 12.7806,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.36
+    },
+    {
+      "index_point": 72,
+      "resi": 266,
+      "x": -17.6294,
+      "y": -0.7992,
+      "profondeur_z": 3.4763,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 89.72
+    },
+    {
+      "index_point": 73,
+      "resi": 272,
+      "x": -11.7071,
+      "y": 0.1762,
+      "profondeur_z": 3.9808,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 87.13
+    },
+    {
+      "index_point": 74,
+      "resi": 273,
+      "x": -5.9594,
+      "y": 1.9873,
+      "profondeur_z": 4.4475,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 80.81
+    },
+    {
+      "index_point": 75,
+      "resi": 275,
+      "x": -6.1774,
+      "y": -3.6815,
+      "profondeur_z": 4.0487,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 85.38
+    },
+    {
+      "index_point": 76,
+      "resi": 279,
+      "x": -6.3526,
+      "y": -11.2494,
+      "profondeur_z": 6.7064,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 90.19
+    },
+    {
+      "index_point": 77,
+      "resi": 281,
+      "x": -3.9039,
+      "y": -11.9476,
+      "profondeur_z": 12.9152,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 89.5
+    },
+    {
+      "index_point": 78,
+      "resi": 282,
+      "x": -3.9544,
+      "y": -8.6811,
+      "profondeur_z": 16.2255,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.59
+    },
+    {
+      "index_point": 79,
+      "resi": 287,
+      "x": -4.3707,
+      "y": -3.0301,
+      "profondeur_z": 18.15,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.36
+    },
+    {
+      "index_point": 80,
+      "resi": 291,
+      "x": -4.9417,
+      "y": 2.6386,
+      "profondeur_z": 19.8842,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.77
+    },
+    {
+      "index_point": 81,
+      "resi": 295,
+      "x": -5.7919,
+      "y": 8.1881,
+      "profondeur_z": 20.9612,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.23
+    },
+    {
+      "index_point": 82,
+      "resi": 299,
+      "x": -5.1956,
+      "y": 12.8217,
+      "profondeur_z": 22.9164,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.47
+    },
+    {
+      "index_point": 83,
+      "resi": 303,
+      "x": -4.8296,
+      "y": 15.792,
+      "profondeur_z": 23.2551,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.64
+    },
+    {
+      "index_point": 84,
+      "resi": 304,
+      "x": -4.9789,
+      "y": 21.6312,
+      "profondeur_z": 24.411,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 94.36
+    },
+    {
+      "index_point": 85,
+      "resi": 311,
+      "x": -3.4932,
+      "y": 23.5596,
+      "profondeur_z": 18.9511,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 93.19
+    },
+    {
+      "index_point": 86,
+      "resi": 315,
+      "x": -8.5931,
+      "y": 22.113,
+      "profondeur_z": 13.1946,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 92.88
+    },
+    {
+      "index_point": 87,
+      "resi": 317,
+      "x": -7.7416,
+      "y": 16.8168,
+      "profondeur_z": 12.5515,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 91.81
+    },
+    {
+      "index_point": 88,
+      "resi": 319,
+      "x": -3.4233,
+      "y": 17.4557,
+      "profondeur_z": 6.7954,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 85.62
+    },
+    {
+      "index_point": 89,
+      "resi": 321,
+      "x": -0.5536,
+      "y": 23.7607,
+      "profondeur_z": 6.5098,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 91.94
+    },
+    {
+      "index_point": 90,
+      "resi": 331,
+      "x": 3.4394,
+      "y": 27.8504,
+      "profondeur_z": -0.0001,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 90.81
+    },
+    {
+      "index_point": 91,
+      "resi": 335,
+      "x": 9.7279,
+      "y": 29.8903,
+      "profondeur_z": -3.0927,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 91.81
+    },
+    {
+      "index_point": 92,
+      "resi": 342,
+      "x": 12.6521,
+      "y": 34.5455,
+      "profondeur_z": 2.5691,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 93.03
+    },
+    {
+      "index_point": 93,
+      "resi": 347,
+      "x": 8.4736,
+      "y": 35.3982,
+      "profondeur_z": 6.827,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 92.2
+    },
+    {
+      "index_point": 94,
+      "resi": 350,
+      "x": 7.6256,
+      "y": 35.4344,
+      "profondeur_z": 8.0158,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 91.48
+    },
+    {
+      "index_point": 95,
+      "resi": 351,
+      "x": 6.5745,
+      "y": 29.5691,
+      "profondeur_z": 10.7429,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 92.12
+    },
+    {
+      "index_point": 96,
+      "resi": 353,
+      "x": 1.8883,
+      "y": 25.34,
+      "profondeur_z": 11.6142,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 94.38
+    },
+    {
+      "index_point": 97,
+      "resi": 355,
+      "x": -2.8983,
+      "y": 20.3449,
+      "profondeur_z": 13.3152,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 92.81
+    },
+    {
+      "index_point": 98,
+      "resi": 357,
+      "x": -2.9796,
+      "y": 15.3719,
+      "profondeur_z": 15.3425,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 92.62
+    },
+    {
+      "index_point": 99,
+      "resi": 358,
+      "x": 1.2399,
+      "y": 14.506,
+      "profondeur_z": 14.4896,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.02
+    },
+    {
+      "index_point": 100,
+      "resi": 363,
+      "x": 5.6463,
+      "y": 10.2785,
+      "profondeur_z": 14.6246,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.53
+    },
+    {
+      "index_point": 101,
+      "resi": 367,
+      "x": 9.4583,
+      "y": 5.5496,
+      "profondeur_z": 15.2377,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.41
+    },
+    {
+      "index_point": 102,
+      "resi": 371,
+      "x": 12.5798,
+      "y": 0.371,
+      "profondeur_z": 16.1627,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.28
+    },
+    {
+      "index_point": 103,
+      "resi": 375,
+      "x": 14.3093,
+      "y": -5.1088,
+      "profondeur_z": 17.884,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 90.64
+    },
+    {
+      "index_point": 104,
+      "resi": 379,
+      "x": 14.6716,
+      "y": -7.8873,
+      "profondeur_z": 18.7889,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 87.19
+    },
+    {
+      "index_point": 105,
+      "resi": 380,
+      "x": 16.8658,
+      "y": -13.203,
+      "profondeur_z": 17.1766,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 67.69
+    },
+    {
+      "index_point": 106,
+      "resi": 385,
+      "x": 19.9624,
+      "y": -15.9423,
+      "profondeur_z": 13.2401,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 58.16
+    },
+    {
+      "index_point": 107,
+      "resi": 389,
+      "x": 23.0181,
+      "y": -18.8101,
+      "profondeur_z": 9.4168,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 49.73
+    },
+    {
+      "index_point": 108,
+      "resi": 392,
+      "x": 23.9352,
+      "y": -20.3121,
+      "profondeur_z": 8.6785,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 45.78
+    },
+    {
+      "index_point": 109,
+      "resi": 394,
+      "x": 22.9,
+      "y": -27.6371,
+      "profondeur_z": 6.5139,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 47.75
+    },
+    {
+      "index_point": 110,
+      "resi": 396,
+      "x": 17.9421,
+      "y": -26.9078,
+      "profondeur_z": 10.1572,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 57.72
+    },
+    {
+      "index_point": 111,
+      "resi": 398,
+      "x": 13.3451,
+      "y": -27.1692,
+      "profondeur_z": 6.7194,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 75.31
+    },
+    {
+      "index_point": 112,
+      "resi": 399,
+      "x": 8.7227,
+      "y": -26.4993,
+      "profondeur_z": 3.1819,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 89.08
+    },
+    {
+      "index_point": 113,
+      "resi": 404,
+      "x": 11.1046,
+      "y": -27.9006,
+      "profondeur_z": -2.1496,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 91.73
+    },
+    {
+      "index_point": 114,
+      "resi": 409,
+      "x": 12.6133,
+      "y": -28.4254,
+      "profondeur_z": -6.3672,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 92.14
+    },
+    {
+      "index_point": 115,
+      "resi": 411,
+      "x": 15.9654,
+      "y": -21.1777,
+      "profondeur_z": -7.7636,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 90.81
+    },
+    {
+      "index_point": 116,
+      "resi": 412,
+      "x": 20.3908,
+      "y": -15.3789,
+      "profondeur_z": -8.9094,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.39
+    },
+    {
+      "index_point": 117,
+      "resi": 417,
+      "x": 20.9423,
+      "y": -9.0537,
+      "profondeur_z": -10.3819,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.48
+    },
+    {
+      "index_point": 118,
+      "resi": 421,
+      "x": 21.2735,
+      "y": -3.0616,
+      "profondeur_z": -11.274,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.61
+    },
+    {
+      "index_point": 119,
+      "resi": 425,
+      "x": 21.3164,
+      "y": 2.8413,
+      "profondeur_z": -12.153,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.55
+    },
+    {
+      "index_point": 120,
+      "resi": 429,
+      "x": 21.1784,
+      "y": 8.8007,
+      "profondeur_z": -12.7675,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.41
+    },
+    {
+      "index_point": 121,
+      "resi": 433,
+      "x": 21.6525,
+      "y": 11.775,
+      "profondeur_z": -13.1827,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.61
+    },
+    {
+      "index_point": 122,
+      "resi": 434,
+      "x": 22.0827,
+      "y": 14.8568,
+      "profondeur_z": -16.3998,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 93.5
+    },
+    {
+      "index_point": 123,
+      "resi": 436,
+      "x": 20.0862,
+      "y": 17.8901,
+      "profondeur_z": -11.9891,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 87.75
+    },
+    {
+      "index_point": 124,
+      "resi": 442,
+      "x": 22.9829,
+      "y": 14.5846,
+      "profondeur_z": -5.9252,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 93.88
+    },
+    {
+      "index_point": 125,
+      "resi": 443,
+      "x": 24.4566,
+      "y": 11.1951,
+      "profondeur_z": -7.0049,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 92.94
+    },
+    {
+      "index_point": 126,
+      "resi": 444,
+      "x": 23.0625,
+      "y": 8.6414,
+      "profondeur_z": -3.1011,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.53
+    },
+    {
+      "index_point": 127,
+      "resi": 449,
+      "x": 20.7167,
+      "y": 4.4301,
+      "profondeur_z": 0.4991,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.02
+    },
+    {
+      "index_point": 128,
+      "resi": 453,
+      "x": 18.2338,
+      "y": 0.0086,
+      "profondeur_z": 3.7111,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.92
+    },
+    {
+      "index_point": 129,
+      "resi": 457,
+      "x": 14.5538,
+      "y": -4.5963,
+      "profondeur_z": 7.0253,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.94
+    },
+    {
+      "index_point": 130,
+      "resi": 461,
+      "x": 9.3489,
+      "y": -7.2277,
+      "profondeur_z": 8.8314,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.67
+    },
+    {
+      "index_point": 131,
+      "resi": 465,
+      "x": 6.9412,
+      "y": -8.9476,
+      "profondeur_z": 8.9173,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.2
+    },
+    {
+      "index_point": 132,
+      "resi": 466,
+      "x": 4.2907,
+      "y": -11.9916,
+      "profondeur_z": 10.8808,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 88.06
+    },
+    {
+      "index_point": 133,
+      "resi": 468,
+      "x": 0.546,
+      "y": -8.0661,
+      "profondeur_z": 8.1752,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 90.19
+    },
+    {
+      "index_point": 134,
+      "resi": 470,
+      "x": 4.4823,
+      "y": -2.5916,
+      "profondeur_z": 7.5058,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 86.88
+    },
+    {
+      "index_point": 135,
+      "resi": 472,
+      "x": 6.8695,
+      "y": 3.2686,
+      "profondeur_z": 6.6159,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 85.88
+    },
+    {
+      "index_point": 136,
+      "resi": 473,
+      "x": 10.4957,
+      "y": 8.0008,
+      "profondeur_z": 6.4656,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 90.88
+    },
+    {
+      "index_point": 137,
+      "resi": 478,
+      "x": 14.727,
+      "y": 12.1876,
+      "profondeur_z": 5.861,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 94.7
+    },
+    {
+      "index_point": 138,
+      "resi": 482,
+      "x": 18.8163,
+      "y": 16.7168,
+      "profondeur_z": 5.1061,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.02
+    },
+    {
+      "index_point": 139,
+      "resi": 486,
+      "x": 19.862,
+      "y": 18.8616,
+      "profondeur_z": 4.2836,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 94.12
+    },
+    {
+      "index_point": 140,
+      "resi": 487,
+      "x": 15.7247,
+      "y": 23.9205,
+      "profondeur_z": 1.0186,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 93.31
+    },
+    {
+      "index_point": 141,
+      "resi": 488,
+      "x": 13.7108,
+      "y": 18.9706,
+      "profondeur_z": -3.3478,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 93.39
+    },
+    {
+      "index_point": 142,
+      "resi": 493,
+      "x": 13.2432,
+      "y": 13.0433,
+      "profondeur_z": -2.5868,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.39
+    },
+    {
+      "index_point": 143,
+      "resi": 497,
+      "x": 12.9455,
+      "y": 7.1643,
+      "profondeur_z": -1.6767,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.17
+    },
+    {
+      "index_point": 144,
+      "resi": 501,
+      "x": 11.219,
+      "y": 1.6423,
+      "profondeur_z": -1.0414,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 94.81
+    },
+    {
+      "index_point": 145,
+      "resi": 505,
+      "x": 9.2952,
+      "y": -4.0105,
+      "profondeur_z": -1.4973,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.27
+    },
+    {
+      "index_point": 146,
+      "resi": 509,
+      "x": 7.2747,
+      "y": -9.5043,
+      "profondeur_z": -2.1904,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.44
+    },
+    {
+      "index_point": 147,
+      "resi": 513,
+      "x": 5.187,
+      "y": -15.1147,
+      "profondeur_z": -2.8599,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 96.03
+    },
+    {
+      "index_point": 148,
+      "resi": 517,
+      "x": 3.5895,
+      "y": -20.7448,
+      "profondeur_z": -3.5974,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.27
+    },
+    {
+      "index_point": 149,
+      "resi": 520,
+      "x": 3.5549,
+      "y": -22.1761,
+      "profondeur_z": -3.7312,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 95.28
+    },
+    {
+      "index_point": 150,
+      "resi": 522,
+      "x": 8.6864,
+      "y": -22.0404,
+      "profondeur_z": -10.498,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 96.0
+    },
+    {
+      "index_point": 151,
+      "resi": 524,
+      "x": 12.2145,
+      "y": -18.0845,
+      "profondeur_z": -12.2705,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 96.06
+    },
+    {
+      "index_point": 152,
+      "resi": 525,
+      "x": 9.2531,
+      "y": -14.8772,
+      "profondeur_z": -12.7135,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.16
+    },
+    {
+      "index_point": 153,
+      "resi": 530,
+      "x": 7.5724,
+      "y": -9.2483,
+      "profondeur_z": -14.138,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.42
+    },
+    {
+      "index_point": 154,
+      "resi": 534,
+      "x": 5.5073,
+      "y": -3.9226,
+      "profondeur_z": -15.6554,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.83
+    },
+    {
+      "index_point": 155,
+      "resi": 538,
+      "x": 3.0321,
+      "y": 1.5552,
+      "profondeur_z": -16.6802,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 96.97
+    },
+    {
+      "index_point": 156,
+      "resi": 542,
+      "x": 0.3721,
+      "y": 6.7786,
+      "profondeur_z": -17.0974,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.17
+    },
+    {
+      "index_point": 157,
+      "resi": 546,
+      "x": -0.7805,
+      "y": 9.4866,
+      "profondeur_z": -17.6006,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.33
+    },
+    {
+      "index_point": 158,
+      "resi": 547,
+      "x": -3.8401,
+      "y": 14.774,
+      "profondeur_z": -18.1848,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 92.25
+    },
+    {
+      "index_point": 159,
+      "resi": 552,
+      "x": -5.7081,
+      "y": 17.0482,
+      "profondeur_z": -18.1927,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 90.14
+    },
+    {
+      "index_point": 160,
+      "resi": 554,
+      "x": -7.5008,
+      "y": 22.6437,
+      "profondeur_z": -12.7095,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 88.56
+    },
+    {
+      "index_point": 161,
+      "resi": 558,
+      "x": -9.9076,
+      "y": 22.6943,
+      "profondeur_z": -4.8725,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 82.0
+    },
+    {
+      "index_point": 162,
+      "resi": 562,
+      "x": -16.5901,
+      "y": 23.1912,
+      "profondeur_z": -8.6741,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 76.75
+    },
+    {
+      "index_point": 163,
+      "resi": 566,
+      "x": -14.454,
+      "y": 14.7164,
+      "profondeur_z": -7.3729,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 75.94
+    },
+    {
+      "index_point": 164,
+      "resi": 568,
+      "x": -9.339,
+      "y": 16.8007,
+      "profondeur_z": -5.2691,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 79.88
+    },
+    {
+      "index_point": 165,
+      "resi": 570,
+      "x": -5.9897,
+      "y": 13.9271,
+      "profondeur_z": -1.3067,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 82.19
+    },
+    {
+      "index_point": 166,
+      "resi": 571,
+      "x": -1.5338,
+      "y": 14.4712,
+      "profondeur_z": -1.2176,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 88.16
+    },
+    {
+      "index_point": 167,
+      "resi": 576,
+      "x": 3.3452,
+      "y": 17.0736,
+      "profondeur_z": 0.8757,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.17
+    },
+    {
+      "index_point": 168,
+      "resi": 580,
+      "x": 8.286,
+      "y": 19.558,
+      "profondeur_z": 3.4031,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.17
+    },
+    {
+      "index_point": 169,
+      "resi": 586,
+      "x": 12.1237,
+      "y": 22.2072,
+      "profondeur_z": 3.596,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.02
+    },
+    {
+      "index_point": 170,
+      "resi": 587,
+      "x": 13.0746,
+      "y": 22.2352,
+      "profondeur_z": 10.9157,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 93.77
+    },
+    {
+      "index_point": 171,
+      "resi": 592,
+      "x": 12.4028,
+      "y": 22.1889,
+      "profondeur_z": 13.1077,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 92.64
+    },
+    {
+      "index_point": 172,
+      "resi": 596,
+      "x": 8.1433,
+      "y": 25.1044,
+      "profondeur_z": 17.0538,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": false,
+      "plddt": 87.62
+    },
+    {
+      "index_point": 173,
+      "resi": 597,
+      "x": 9.5184,
+      "y": 18.9751,
+      "profondeur_z": 18.9465,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.56
+    },
+    {
+      "index_point": 174,
+      "resi": 602,
+      "x": 11.6541,
+      "y": 11.5511,
+      "profondeur_z": 19.8703,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.28
+    },
+    {
+      "index_point": 175,
+      "resi": 606,
+      "x": 12.009,
+      "y": 5.547,
+      "profondeur_z": 22.0506,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.67
+    },
+    {
+      "index_point": 176,
+      "resi": 610,
+      "x": 11.3008,
+      "y": -0.4447,
+      "profondeur_z": 24.7964,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 95.42
+    },
+    {
+      "index_point": 177,
+      "resi": 614,
+      "x": 10.3509,
+      "y": -5.4721,
+      "profondeur_z": 28.1836,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.75
+    },
+    {
+      "index_point": 178,
+      "resi": 617,
+      "x": 9.8552,
+      "y": -6.7592,
+      "profondeur_z": 28.8412,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.44
+    },
+    {
+      "index_point": 179,
+      "resi": 618,
+      "x": 9.1464,
+      "y": -11.5798,
+      "profondeur_z": 32.2265,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 92.09
+    },
+    {
+      "index_point": 180,
+      "resi": 622,
+      "x": 8.877,
+      "y": -12.8195,
+      "profondeur_z": 32.899,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 91.36
+    },
+    {
+      "index_point": 181,
+      "resi": 624,
+      "x": 1.9408,
+      "y": -12.9396,
+      "profondeur_z": 28.0064,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 88.25
+    },
+    {
+      "index_point": 182,
+      "resi": 630,
+      "x": 3.3225,
+      "y": -9.609,
+      "profondeur_z": 24.0034,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 87.88
+    },
+    {
+      "index_point": 183,
+      "resi": 631,
+      "x": 4.6248,
+      "y": -2.5773,
+      "profondeur_z": 17.7916,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 93.13
+    },
+    {
+      "index_point": 184,
+      "resi": 638,
+      "x": 1.441,
+      "y": 1.9696,
+      "profondeur_z": 16.2395,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": true,
+      "plddt": 93.3
+    },
+    {
+      "index_point": 185,
+      "resi": 640,
+      "x": 0.9049,
+      "y": 6.0495,
+      "profondeur_z": 10.4281,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 86.31
+    },
+    {
+      "index_point": 186,
+      "resi": 642,
+      "x": -3.5856,
+      "y": 9.1506,
+      "profondeur_z": 9.3858,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 89.38
+    },
+    {
+      "index_point": 187,
+      "resi": 644,
+      "x": -5.2978,
+      "y": 10.7526,
+      "profondeur_z": 4.9524,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 77.44
+    },
+    {
+      "index_point": 188,
+      "resi": 645,
+      "x": -10.5002,
+      "y": 7.6622,
+      "profondeur_z": 9.6653,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 89.81
+    },
+    {
+      "index_point": 189,
+      "resi": 650,
+      "x": -12.4286,
+      "y": 2.2566,
+      "profondeur_z": 11.4383,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.95
+    },
+    {
+      "index_point": 190,
+      "resi": 654,
+      "x": -13.169,
+      "y": -3.5782,
+      "profondeur_z": 12.8601,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.95
+    },
+    {
+      "index_point": 191,
+      "resi": 658,
+      "x": -13.4702,
+      "y": -9.3542,
+      "profondeur_z": 14.393,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 94.41
+    },
+    {
+      "index_point": 192,
+      "resi": 664,
+      "x": -13.7057,
+      "y": -13.8877,
+      "profondeur_z": 16.5029,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 90.92
+    },
+    {
+      "index_point": 193,
+      "resi": 665,
+      "x": -15.1348,
+      "y": -19.2786,
+      "profondeur_z": 17.0396,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 89.0
+    },
+    {
+      "index_point": 194,
+      "resi": 670,
+      "x": -14.603,
+      "y": -22.0765,
+      "profondeur_z": 11.4392,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 88.02
+    },
+    {
+      "index_point": 195,
+      "resi": 674,
+      "x": -12.9497,
+      "y": -20.0649,
+      "profondeur_z": 6.4924,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 88.2
+    },
+    {
+      "index_point": 196,
+      "resi": 677,
+      "x": -12.7733,
+      "y": -18.5439,
+      "profondeur_z": 5.2186,
+      "loc": "I",
+      "loc_raw": "I",
+      "is_helix_axis": true,
+      "plddt": 90.48
+    },
+    {
+      "index_point": 197,
+      "resi": 678,
+      "x": -13.1209,
+      "y": -13.499,
+      "profondeur_z": 1.1779,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 93.05
+    },
+    {
+      "index_point": 198,
+      "resi": 683,
+      "x": -14.669,
+      "y": -9.0968,
+      "profondeur_z": -2.5927,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 92.39
+    },
+    {
+      "index_point": 199,
+      "resi": 687,
+      "x": -16.5635,
+      "y": -5.0245,
+      "profondeur_z": -6.5322,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 91.89
+    },
+    {
+      "index_point": 200,
+      "resi": 691,
+      "x": -18.3343,
+      "y": -0.7606,
+      "profondeur_z": -10.5118,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 89.44
+    },
+    {
+      "index_point": 201,
+      "resi": 695,
+      "x": -20.1912,
+      "y": 3.5909,
+      "profondeur_z": -14.0894,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 85.28
+    },
+    {
+      "index_point": 202,
+      "resi": 699,
+      "x": -21.0924,
+      "y": 5.6418,
+      "profondeur_z": -14.8001,
+      "loc": "M",
+      "loc_raw": "M",
+      "is_helix_axis": true,
+      "plddt": 82.64
+    },
+    {
+      "index_point": 203,
+      "resi": 700,
+      "x": -18.5819,
+      "y": 9.1033,
+      "profondeur_z": -16.4611,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 72.06
+    },
+    {
+      "index_point": 204,
+      "resi": 702,
+      "x": -21.6511,
+      "y": 13.1629,
+      "profondeur_z": -14.0022,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 71.56
+    },
+    {
+      "index_point": 205,
+      "resi": 704,
+      "x": -25.3051,
+      "y": 12.1155,
+      "profondeur_z": -9.1035,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 73.12
+    },
+    {
+      "index_point": 206,
+      "resi": 710,
+      "x": -25.68,
+      "y": 11.8894,
+      "profondeur_z": -0.3814,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 78.62
+    },
+    {
+      "index_point": 207,
+      "resi": 714,
+      "x": -21.033,
+      "y": 13.0252,
+      "profondeur_z": 4.1662,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 61.75
+    },
+    {
+      "index_point": 208,
+      "resi": 716,
+      "x": -23.2544,
+      "y": 15.426,
+      "profondeur_z": 8.9016,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 75.0
+    },
+    {
+      "index_point": 209,
+      "resi": 718,
+      "x": -19.9045,
+      "y": 20.6284,
+      "profondeur_z": 9.3473,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 83.62
+    },
+    {
+      "index_point": 210,
+      "resi": 722,
+      "x": -13.5767,
+      "y": 24.5625,
+      "profondeur_z": 13.142,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 91.12
+    },
+    {
+      "index_point": 211,
+      "resi": 724,
+      "x": -11.6201,
+      "y": 26.7066,
+      "profondeur_z": 19.1714,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 92.81
+    },
+    {
+      "index_point": 212,
+      "resi": 728,
+      "x": -9.618,
+      "y": 33.0732,
+      "profondeur_z": 15.1545,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 87.38
+    },
+    {
+      "index_point": 213,
+      "resi": 730,
+      "x": -12.4358,
+      "y": 30.8887,
+      "profondeur_z": 9.7144,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 84.62
+    },
+    {
+      "index_point": 214,
+      "resi": 734,
+      "x": -18.6618,
+      "y": 30.4391,
+      "profondeur_z": 14.523,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 84.44
+    },
+    {
+      "index_point": 215,
+      "resi": 736,
+      "x": -15.2913,
+      "y": 31.3093,
+      "profondeur_z": 19.8362,
+      "loc": "O",
+      "loc_raw": "O",
+      "is_helix_axis": false,
+      "plddt": 72.25
+    },
+    {
+      "index_point": 216,
+      "resi": -1,
+      "x": -34.0013,
+      "y": 111.1998,
+      "profondeur_z": 72.27,
+      "loc": "FERMETURE",
+      "loc_raw": "FERMETURE",
+      "is_helix_axis": false,
+      "plddt": 100.0
+    },
+    {
+      "index_point": 217,
+      "resi": -2,
+      "x": -18.9637,
+      "y": -20.5036,
+      "profondeur_z": 115.2543,
+      "loc": "FERMETURE",
+      "loc_raw": "FERMETURE",
+      "is_helix_axis": false,
+      "plddt": 100.0
+    },
+    {
+      "index_point": 218,
+      "resi": -3,
+      "x": 16.0788,
+      "y": -130.2214,
+      "profondeur_z": 36.5302,
+      "loc": "FERMETURE",
+      "loc_raw": "FERMETURE",
+      "is_helix_axis": false,
+      "plddt": 100.0
+    },
+    {
+      "index_point": 219,
+      "resi": 14,
+      "x": 3.6985,
+      "y": -37.1674,
+      "profondeur_z": 10.6544,
+      "loc": "FERMETURE",
+      "loc_raw": "FERMETURE",
+      "is_helix_axis": false,
+      "plddt": 100.0
+    }
+  ],
+  "croisements": [
+    {
+      "id_croisement": 1,
+      "x": 3.4531,
+      "y": -30.3043,
+      "signe": -1,
+      "ecart_profondeur": 17.6768,
+      "segment_over": {
+        "index_segment": 0,
+        "param_t": 0.9575,
+        "resi_start": 14,
+        "resi_end": 18,
+        "loc": "I",
+        "plddt_moyen": 68.44
+      },
+      "segment_under": {
+        "index_segment": 6,
+        "param_t": 0.256,
+        "resi_start": 32,
+        "resi_end": 34,
+        "loc": "I",
+        "plddt_moyen": 90.0
+      }
+    },
+    {
+      "id_croisement": 2,
+      "x": 3.558,
+      "y": -29.4534,
+      "signe": 1,
+      "ecart_profondeur": 23.7373,
+      "segment_over": {
+        "index_segment": 1,
+        "param_t": 0.0917,
+        "resi_start": 18,
+        "resi_end": 20,
+        "loc": "I",
+        "plddt_moyen": 82.81
+      },
+      "segment_under": {
+        "index_segment": 7,
+        "param_t": 0.4978,
+        "resi_start": 34,
+        "resi_end": 36,
+        "loc": "I",
+        "plddt_moyen": 90.34
+      }
+    },
+    {
+      "id_croisement": 3,
+      "x": 2.9724,
+      "y": -23.3805,
+      "signe": -1,
+      "ecart_profondeur": 27.8167,
+      "segment_over": {
+        "index_segment": 2,
+        "param_t": 0.3056,
+        "resi_start": 20,
+        "resi_end": 21,
+        "loc": "I",
+        "plddt_moyen": 84.83
+      },
+      "segment_under": {
+        "index_segment": 8,
+        "param_t": 0.8457,
+        "resi_start": 36,
+        "resi_end": 38,
+        "loc": "I",
+        "plddt_moyen": 91.97
+      }
+    },
+    {
+      "id_croisement": 4,
+      "x": -1.6113,
+      "y": -18.3067,
+      "signe": 1,
+      "ecart_profondeur": 9.7018,
+      "segment_over": {
+        "index_segment": 28,
+        "param_t": 0.4572,
+        "resi_start": 115,
+        "resi_end": 116,
+        "loc": "I->M",
+        "plddt_moyen": 96.18
+      },
+      "segment_under": {
+        "index_segment": 10,
+        "param_t": 0.7275,
+        "resi_start": 40,
+        "resi_end": 42,
+        "loc": "I",
+        "plddt_moyen": 93.62
+      }
+    },
+    {
+      "id_croisement": 5,
+      "x": -1.5859,
+      "y": -13.7882,
+      "signe": -1,
+      "ecart_profondeur": 23.469,
+      "segment_over": {
+        "index_segment": 47,
+        "param_t": 0.2457,
+        "resi_start": 181,
+        "resi_end": 186,
+        "loc": "I",
+        "plddt_moyen": 93.1
+      },
+      "segment_under": {
+        "index_segment": 12,
+        "param_t": 0.0011,
+        "resi_start": 43,
+        "resi_end": 48,
+        "loc": "M",
+        "plddt_moyen": 96.77
+      }
+    },
+    {
+      "id_croisement": 6,
+      "x": -4.414,
+      "y": -2.6003,
+      "signe": 1,
+      "ecart_profondeur": 33.7386,
+      "segment_over": {
+        "index_segment": 79,
+        "param_t": 0.0758,
+        "resi_start": 287,
+        "resi_end": 291,
+        "loc": "M",
+        "plddt_moyen": 95.56
+      },
+      "segment_under": {
+        "index_segment": 14,
+        "param_t": 0.1559,
+        "resi_start": 52,
+        "resi_end": 56,
+        "loc": "M",
+        "plddt_moyen": 94.78
+      }
+    },
+    {
+      "id_croisement": 7,
+      "x": -6.8311,
+      "y": 9.8417,
+      "signe": -1,
+      "ecart_profondeur": 15.4236,
+      "segment_over": {
+        "index_segment": 187,
+        "param_t": 0.2947,
+        "resi_start": 644,
+        "resi_end": 645,
+        "loc": "O->M",
+        "plddt_moyen": 83.63
+      },
+      "segment_under": {
+        "index_segment": 16,
+        "param_t": 0.6205,
+        "resi_start": 62,
+        "resi_end": 63,
+        "loc": "M->O",
+        "plddt_moyen": 87.38
+      }
+    },
+    {
+      "id_croisement": 8,
+      "x": -8.3653,
+      "y": 8.9304,
+      "signe": 1,
+      "ecart_profondeur": 13.6531,
+      "segment_over": {
+        "index_segment": 187,
+        "param_t": 0.5896,
+        "resi_start": 644,
+        "resi_end": 645,
+        "loc": "O->M",
+        "plddt_moyen": 83.63
+      },
+      "segment_under": {
+        "index_segment": 17,
+        "param_t": 0.5931,
+        "resi_start": 63,
+        "resi_end": 67,
+        "loc": "O",
+        "plddt_moyen": 74.23
+      }
+    },
+    {
+      "id_croisement": 9,
+      "x": -8.6224,
+      "y": 1.1481,
+      "signe": -1,
+      "ecart_profondeur": 9.6071,
+      "segment_over": {
+        "index_segment": 73,
+        "param_t": 0.5367,
+        "resi_start": 272,
+        "resi_end": 273,
+        "loc": "M->I",
+        "plddt_moyen": 83.97
+      },
+      "segment_under": {
+        "index_segment": 18,
+        "param_t": 0.7479,
+        "resi_start": 67,
+        "resi_end": 68,
+        "loc": "O->M",
+        "plddt_moyen": 70.76
+      }
+    },
+    {
+      "id_croisement": 10,
+      "x": -11.0061,
+      "y": -24.3408,
+      "signe": 1,
+      "ecart_profondeur": 18.582,
+      "segment_over": {
+        "index_segment": 50,
+        "param_t": 0.0597,
+        "resi_start": 196,
+        "resi_end": 198,
+        "loc": "I",
+        "plddt_moyen": 78.37
+      },
+      "segment_under": {
+        "index_segment": 24,
+        "param_t": 0.0852,
+        "resi_start": 88,
+        "resi_end": 106,
+        "loc": "I",
+        "plddt_moyen": 90.03
+      }
+    },
+    {
+      "id_croisement": 11,
+      "x": -0.7323,
+      "y": -13.111,
+      "signe": -1,
+      "ecart_profondeur": 15.2111,
+      "segment_over": {
+        "index_segment": 47,
+        "param_t": 0.0496,
+        "resi_start": 181,
+        "resi_end": 186,
+        "loc": "I",
+        "plddt_moyen": 93.1
+      },
+      "segment_under": {
+        "index_segment": 29,
+        "param_t": 0.3378,
+        "resi_start": 116,
+        "resi_end": 121,
+        "loc": "M",
+        "plddt_moyen": 96.78
+      }
+    },
+    {
+      "id_croisement": 12,
+      "x": 1.9743,
+      "y": 1.208,
+      "signe": -1,
+      "ecart_profondeur": 24.9294,
+      "segment_over": {
+        "index_segment": 183,
+        "param_t": 0.8325,
+        "resi_start": 631,
+        "resi_end": 638,
+        "loc": "O",
+        "plddt_moyen": 93.21
+      },
+      "segment_under": {
+        "index_segment": 31,
+        "param_t": 0.5481,
+        "resi_start": 125,
+        "resi_end": 129,
+        "loc": "M",
+        "plddt_moyen": 90.48
+      }
+    },
+    {
+      "id_croisement": 13,
+      "x": 2.5468,
+      "y": 2.5082,
+      "signe": 1,
+      "ecart_profondeur": 8.6184,
+      "segment_over": {
+        "index_segment": 31,
+        "param_t": 0.7014,
+        "resi_start": 125,
+        "resi_end": 129,
+        "loc": "M",
+        "plddt_moyen": 90.48
+      },
+      "segment_under": {
+        "index_segment": 155,
+        "param_t": 0.1825,
+        "resi_start": 538,
+        "resi_end": 542,
+        "loc": "M",
+        "plddt_moyen": 96.07
+      }
+    },
+    {
+      "id_croisement": 14,
+      "x": 4.4887,
+      "y": 11.3891,
+      "signe": 1,
+      "ecart_profondeur": 23.2556,
+      "segment_over": {
+        "index_segment": 99,
+        "param_t": 0.7373,
+        "resi_start": 358,
+        "resi_end": 363,
+        "loc": "M",
+        "plddt_moyen": 92.27
+      },
+      "segment_under": {
+        "index_segment": 32,
+        "param_t": 0.8606,
+        "resi_start": 129,
+        "resi_end": 133,
+        "loc": "M",
+        "plddt_moyen": 91.36
+      }
+    },
+    {
+      "id_croisement": 15,
+      "x": 3.6159,
+      "y": 17.2098,
+      "signe": 1,
+      "ecart_profondeur": 10.1244,
+      "segment_over": {
+        "index_segment": 167,
+        "param_t": 0.0548,
+        "resi_start": 576,
+        "resi_end": 580,
+        "loc": "M",
+        "plddt_moyen": 93.17
+      },
+      "segment_under": {
+        "index_segment": 34,
+        "param_t": 0.3551,
+        "resi_start": 137,
+        "resi_end": 138,
+        "loc": "M->O",
+        "plddt_moyen": 92.04
+      }
+    },
+    {
+      "id_croisement": 16,
+      "x": 8.3225,
+      "y": 19.5833,
+      "signe": -1,
+      "ecart_profondeur": 20.6856,
+      "segment_over": {
+        "index_segment": 168,
+        "param_t": 0.0095,
+        "resi_start": 580,
+        "resi_end": 586,
+        "loc": "M",
+        "plddt_moyen": 94.1
+      },
+      "segment_under": {
+        "index_segment": 36,
+        "param_t": 0.46,
+        "resi_start": 145,
+        "resi_end": 147,
+        "loc": "O",
+        "plddt_moyen": 85.59
+      }
+    },
+    {
+      "id_croisement": 17,
+      "x": 10.8316,
+      "y": 8.3333,
+      "signe": -1,
+      "ecart_profondeur": 21.36,
+      "segment_over": {
+        "index_segment": 136,
+        "param_t": 0.0794,
+        "resi_start": 473,
+        "resi_end": 478,
+        "loc": "I",
+        "plddt_moyen": 92.79
+      },
+      "segment_under": {
+        "index_segment": 38,
+        "param_t": 0.8268,
+        "resi_start": 148,
+        "resi_end": 153,
+        "loc": "M",
+        "plddt_moyen": 93.08
+      }
+    },
+    {
+      "id_croisement": 18,
+      "x": 11.5832,
+      "y": 2.8069,
+      "signe": 1,
+      "ecart_profondeur": 9.7025,
+      "segment_over": {
+        "index_segment": 143,
+        "param_t": 0.7891,
+        "resi_start": 497,
+        "resi_end": 501,
+        "loc": "I",
+        "plddt_moyen": 94.99
+      },
+      "segment_under": {
+        "index_segment": 39,
+        "param_t": 0.9603,
+        "resi_start": 153,
+        "resi_end": 157,
+        "loc": "M",
+        "plddt_moyen": 94.63
+      }
+    },
+    {
+      "id_croisement": 19,
+      "x": 11.6508,
+      "y": 2.517,
+      "signe": 1,
+      "ecart_profondeur": 34.1149,
+      "segment_over": {
+        "index_segment": 175,
+        "param_t": 0.5057,
+        "resi_start": 606,
+        "resi_end": 610,
+        "loc": "M",
+        "plddt_moyen": 95.55
+      },
+      "segment_under": {
+        "index_segment": 40,
+        "param_t": 0.0175,
+        "resi_start": 157,
+        "resi_end": 161,
+        "loc": "M",
+        "plddt_moyen": 94.94
+      }
+    },
+    {
+      "id_croisement": 20,
+      "x": 12.4257,
+      "y": 0.6266,
+      "signe": -1,
+      "ecart_profondeur": 25.6132,
+      "segment_over": {
+        "index_segment": 101,
+        "param_t": 0.9506,
+        "resi_start": 367,
+        "resi_end": 371,
+        "loc": "M",
+        "plddt_moyen": 94.34
+      },
+      "segment_under": {
+        "index_segment": 40,
+        "param_t": 0.3627,
+        "resi_start": 157,
+        "resi_end": 161,
+        "loc": "M",
+        "plddt_moyen": 94.94
+      }
+    },
+    {
+      "id_croisement": 21,
+      "x": 12.7448,
+      "y": -0.1517,
+      "signe": 1,
+      "ecart_profondeur": 25.3373,
+      "segment_over": {
+        "index_segment": 102,
+        "param_t": 0.0954,
+        "resi_start": 371,
+        "resi_end": 375,
+        "loc": "M",
+        "plddt_moyen": 92.46
+      },
+      "segment_under": {
+        "index_segment": 40,
+        "param_t": 0.5048,
+        "resi_start": 157,
+        "resi_end": 161,
+        "loc": "M",
+        "plddt_moyen": 94.94
+      }
+    },
+    {
+      "id_croisement": 22,
+      "x": 14.7504,
+      "y": -4.3503,
+      "signe": 1,
+      "ecart_profondeur": 13.229,
+      "segment_over": {
+        "index_segment": 128,
+        "param_t": 0.9466,
+        "resi_start": 453,
+        "resi_end": 457,
+        "loc": "M",
+        "plddt_moyen": 93.93
+      },
+      "segment_under": {
+        "index_segment": 41,
+        "param_t": 0.2876,
+        "resi_start": 161,
+        "resi_end": 165,
+        "loc": "M",
+        "plddt_moyen": 94.13
+      }
+    },
+    {
+      "id_croisement": 23,
+      "x": 16.1913,
+      "y": -11.5689,
+      "signe": -1,
+      "ecart_profondeur": 18.7215,
+      "segment_over": {
+        "index_segment": 104,
+        "param_t": 0.6926,
+        "resi_start": 379,
+        "resi_end": 380,
+        "loc": "M->I",
+        "plddt_moyen": 77.44
+      },
+      "segment_under": {
+        "index_segment": 43,
+        "param_t": 0.2895,
+        "resi_start": 169,
+        "resi_end": 170,
+        "loc": "M->I",
+        "plddt_moyen": 90.35
+      }
+    },
+    {
+      "id_croisement": 24,
+      "x": 10.6788,
+      "y": -16.4213,
+      "signe": -1,
+      "ecart_profondeur": 14.3719,
+      "segment_over": {
+        "index_segment": 44,
+        "param_t": 0.915,
+        "resi_start": 170,
+        "resi_end": 174,
+        "loc": "I",
+        "plddt_moyen": 90.34
+      },
+      "segment_under": {
+        "index_segment": 151,
+        "param_t": 0.5186,
+        "resi_start": 524,
+        "resi_end": 525,
+        "loc": "I->M",
+        "plddt_moyen": 96.11
+      }
+    },
+    {
+      "id_croisement": 25,
+      "x": 4.785,
+      "y": -16.5316,
+      "signe": 1,
+      "ecart_profondeur": 9.0614,
+      "segment_over": {
+        "index_segment": 45,
+        "param_t": 0.8612,
+        "resi_start": 174,
+        "resi_end": 180,
+        "loc": "I",
+        "plddt_moyen": 90.94
+      },
+      "segment_under": {
+        "index_segment": 147,
+        "param_t": 0.2517,
+        "resi_start": 513,
+        "resi_end": 517,
+        "loc": "I",
+        "plddt_moyen": 95.65
+      }
+    },
+    {
+      "id_croisement": 26,
+      "x": -15.6817,
+      "y": -30.7795,
+      "signe": -1,
+      "ecart_profondeur": 110.4029,
+      "segment_over": {
+        "index_segment": 217,
+        "param_t": 0.0937,
+        "resi_start": -2,
+        "resi_end": -3,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 51,
+        "param_t": 0.2944,
+        "resi_start": 198,
+        "resi_end": 200,
+        "loc": "I",
+        "plddt_moyen": 63.81
+      }
+    },
+    {
+      "id_croisement": 27,
+      "x": -18.1365,
+      "y": -23.0936,
+      "signe": 1,
+      "ecart_profondeur": 115.7275,
+      "segment_over": {
+        "index_segment": 217,
+        "param_t": 0.0236,
+        "resi_start": -2,
+        "resi_end": -3,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 53,
+        "param_t": 0.9807,
+        "resi_start": 205,
+        "resi_end": 206,
+        "loc": "I",
+        "plddt_moyen": 85.82
+      }
+    },
+    {
+      "id_croisement": 28,
+      "x": -19.0846,
+      "y": -19.445,
+      "signe": -1,
+      "ecart_profondeur": 117.4433,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.992,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 55,
+        "param_t": 0.3656,
+        "resi_start": 210,
+        "resi_end": 211,
+        "loc": "I->M",
+        "plddt_moyen": 91.23
+      }
+    },
+    {
+      "id_croisement": 29,
+      "x": -22.0056,
+      "y": 6.1377,
+      "signe": 1,
+      "ecart_profondeur": 103.2972,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.7977,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 61,
+        "param_t": 0.4367,
+        "resi_start": 232,
+        "resi_end": 233,
+        "loc": "M->O",
+        "plddt_moyen": 87.17
+      }
+    },
+    {
+      "id_croisement": 30,
+      "x": -20.9801,
+      "y": 5.7966,
+      "signe": 1,
+      "ecart_profondeur": 18.558,
+      "segment_over": {
+        "index_segment": 61,
+        "param_t": 0.6569,
+        "resi_start": 232,
+        "resi_end": 233,
+        "loc": "M->O",
+        "plddt_moyen": 87.17
+      },
+      "segment_under": {
+        "index_segment": 202,
+        "param_t": 0.0447,
+        "resi_start": 699,
+        "resi_end": 700,
+        "loc": "M->O",
+        "plddt_moyen": 77.35
+      }
+    },
+    {
+      "id_croisement": 31,
+      "x": -20.6513,
+      "y": 6.2499,
+      "signe": -1,
+      "ecart_profondeur": 21.9484,
+      "segment_over": {
+        "index_segment": 62,
+        "param_t": 0.4489,
+        "resi_start": 233,
+        "resi_end": 235,
+        "loc": "O",
+        "plddt_moyen": 88.56
+      },
+      "segment_under": {
+        "index_segment": 202,
+        "param_t": 0.1757,
+        "resi_start": 699,
+        "resi_end": 700,
+        "loc": "M->O",
+        "plddt_moyen": 77.35
+      }
+    },
+    {
+      "id_croisement": 32,
+      "x": -22.1513,
+      "y": 7.4139,
+      "signe": -1,
+      "ecart_profondeur": 96.3122,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.788,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 62,
+        "param_t": 0.9796,
+        "resi_start": 233,
+        "resi_end": 235,
+        "loc": "O",
+        "plddt_moyen": 88.56
+      }
+    },
+    {
+      "id_croisement": 33,
+      "x": -23.4852,
+      "y": 12.4258,
+      "signe": -1,
+      "ecart_profondeur": 13.9078,
+      "segment_over": {
+        "index_segment": 64,
+        "param_t": 0.1751,
+        "resi_start": 236,
+        "resi_end": 243,
+        "loc": "O",
+        "plddt_moyen": 90.02
+      },
+      "segment_under": {
+        "index_segment": 206,
+        "param_t": 0.4723,
+        "resi_start": 710,
+        "resi_end": 714,
+        "loc": "O",
+        "plddt_moyen": 70.19
+      }
+    },
+    {
+      "id_croisement": 34,
+      "x": -23.5944,
+      "y": 12.6059,
+      "signe": 1,
+      "ecart_profondeur": 27.1418,
+      "segment_over": {
+        "index_segment": 64,
+        "param_t": 0.2078,
+        "resi_start": 236,
+        "resi_end": 243,
+        "loc": "O",
+        "plddt_moyen": 90.02
+      },
+      "segment_under": {
+        "index_segment": 204,
+        "param_t": 0.5318,
+        "resi_start": 702,
+        "resi_end": 704,
+        "loc": "O",
+        "plddt_moyen": 72.34
+      }
+    },
+    {
+      "id_croisement": 35,
+      "x": -23.41,
+      "y": 18.4376,
+      "signe": 1,
+      "ecart_profondeur": 84.3614,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.7043,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 65,
+        "param_t": 0.3984,
+        "resi_start": 243,
+        "resi_end": 245,
+        "loc": "O",
+        "plddt_moyen": 90.79
+      }
+    },
+    {
+      "id_croisement": 36,
+      "x": -20.26,
+      "y": 20.0763,
+      "signe": 1,
+      "ecart_profondeur": 9.6933,
+      "segment_over": {
+        "index_segment": 65,
+        "param_t": 0.8422,
+        "resi_start": 243,
+        "resi_end": 245,
+        "loc": "O",
+        "plddt_moyen": 90.79
+      },
+      "segment_under": {
+        "index_segment": 208,
+        "param_t": 0.8939,
+        "resi_start": 716,
+        "resi_end": 718,
+        "loc": "O",
+        "plddt_moyen": 79.31
+      }
+    },
+    {
+      "id_croisement": 37,
+      "x": -14.5234,
+      "y": 14.9916,
+      "signe": -1,
+      "ecart_profondeur": 20.7075,
+      "segment_over": {
+        "index_segment": 68,
+        "param_t": 0.5191,
+        "resi_start": 253,
+        "resi_end": 256,
+        "loc": "O",
+        "plddt_moyen": 91.42
+      },
+      "segment_under": {
+        "index_segment": 162,
+        "param_t": 0.9675,
+        "resi_start": 562,
+        "resi_end": 566,
+        "loc": "O",
+        "plddt_moyen": 76.34
+      }
+    },
+    {
+      "id_croisement": 38,
+      "x": -12.7135,
+      "y": 15.4256,
+      "signe": 1,
+      "ecart_profondeur": 17.1425,
+      "segment_over": {
+        "index_segment": 69,
+        "param_t": 0.0178,
+        "resi_start": 256,
+        "resi_end": 257,
+        "loc": "O->M",
+        "plddt_moyen": 91.26
+      },
+      "segment_under": {
+        "index_segment": 163,
+        "param_t": 0.3403,
+        "resi_start": 566,
+        "resi_end": 568,
+        "loc": "O",
+        "plddt_moyen": 77.91
+      }
+    },
+    {
+      "id_croisement": 39,
+      "x": -12.7136,
+      "y": 0.0104,
+      "signe": 1,
+      "ecart_profondeur": 8.0906,
+      "segment_over": {
+        "index_segment": 189,
+        "param_t": 0.385,
+        "resi_start": 650,
+        "resi_end": 654,
+        "loc": "M",
+        "plddt_moyen": 93.95
+      },
+      "segment_under": {
+        "index_segment": 72,
+        "param_t": 0.83,
+        "resi_start": 266,
+        "resi_end": 272,
+        "loc": "M",
+        "plddt_moyen": 88.42
+      }
+    },
+    {
+      "id_croisement": 40,
+      "x": -5.4754,
+      "y": 10.6471,
+      "signe": 1,
+      "ecart_profondeur": 16.8855,
+      "segment_over": {
+        "index_segment": 81,
+        "param_t": 0.5307,
+        "resi_start": 295,
+        "resi_end": 299,
+        "loc": "M",
+        "plddt_moyen": 94.35
+      },
+      "segment_under": {
+        "index_segment": 187,
+        "param_t": 0.0341,
+        "resi_start": 644,
+        "resi_end": 645,
+        "loc": "O->M",
+        "plddt_moyen": 83.63
+      }
+    },
+    {
+      "id_croisement": 41,
+      "x": -5.0452,
+      "y": 14.0424,
+      "signe": -1,
+      "ecart_profondeur": 24.3435,
+      "segment_over": {
+        "index_segment": 82,
+        "param_t": 0.411,
+        "resi_start": 299,
+        "resi_end": 303,
+        "loc": "M",
+        "plddt_moyen": 94.55
+      },
+      "segment_under": {
+        "index_segment": 165,
+        "param_t": 0.212,
+        "resi_start": 570,
+        "resi_end": 571,
+        "loc": "O->M",
+        "plddt_moyen": 85.17
+      }
+    },
+    {
+      "id_croisement": 42,
+      "x": -4.8346,
+      "y": 15.9847,
+      "signe": 1,
+      "ecart_profondeur": 41.4823,
+      "segment_over": {
+        "index_segment": 83,
+        "param_t": 0.033,
+        "resi_start": 303,
+        "resi_end": 304,
+        "loc": "M->O",
+        "plddt_moyen": 94.5
+      },
+      "segment_under": {
+        "index_segment": 158,
+        "param_t": 0.5324,
+        "resi_start": 547,
+        "resi_end": 552,
+        "loc": "O",
+        "plddt_moyen": 91.2
+      }
+    },
+    {
+      "id_croisement": 43,
+      "x": -4.8667,
+      "y": 17.2422,
+      "signe": -1,
+      "ecart_profondeur": 14.8228,
+      "segment_over": {
+        "index_segment": 83,
+        "param_t": 0.2483,
+        "resi_start": 303,
+        "resi_end": 304,
+        "loc": "M->O",
+        "plddt_moyen": 94.5
+      },
+      "segment_under": {
+        "index_segment": 87,
+        "param_t": 0.6657,
+        "resi_start": 317,
+        "resi_end": 319,
+        "loc": "O",
+        "plddt_moyen": 88.72
+      }
+    },
+    {
+      "id_croisement": 44,
+      "x": -7.4359,
+      "y": 22.4412,
+      "signe": -1,
+      "ecart_profondeur": 27.4087,
+      "segment_over": {
+        "index_segment": 85,
+        "param_t": 0.7731,
+        "resi_start": 311,
+        "resi_end": 315,
+        "loc": "O",
+        "plddt_moyen": 93.03
+      },
+      "segment_under": {
+        "index_segment": 159,
+        "param_t": 0.9638,
+        "resi_start": 552,
+        "resi_end": 554,
+        "loc": "O",
+        "plddt_moyen": 89.35
+      }
+    },
+    {
+      "id_croisement": 45,
+      "x": -5.7293,
+      "y": 17.1145,
+      "signe": 1,
+      "ecart_profondeur": 27.9969,
+      "segment_over": {
+        "index_segment": 87,
+        "param_t": 0.466,
+        "resi_start": 317,
+        "resi_end": 319,
+        "loc": "O",
+        "plddt_moyen": 88.72
+      },
+      "segment_under": {
+        "index_segment": 159,
+        "param_t": 0.0119,
+        "resi_start": 552,
+        "resi_end": 554,
+        "loc": "O",
+        "plddt_moyen": 89.35
+      }
+    },
+    {
+      "id_croisement": 46,
+      "x": -2.9277,
+      "y": 18.5445,
+      "signe": 1,
+      "ecart_profondeur": 7.303,
+      "segment_over": {
+        "index_segment": 97,
+        "param_t": 0.362,
+        "resi_start": 355,
+        "resi_end": 357,
+        "loc": "O",
+        "plddt_moyen": 92.72
+      },
+      "segment_under": {
+        "index_segment": 88,
+        "param_t": 0.1727,
+        "resi_start": 319,
+        "resi_end": 321,
+        "loc": "O",
+        "plddt_moyen": 88.78
+      }
+    },
+    {
+      "id_croisement": 47,
+      "x": -1.3936,
+      "y": 21.9151,
+      "signe": -1,
+      "ecart_profondeur": 6.1871,
+      "segment_over": {
+        "index_segment": 96,
+        "param_t": 0.6856,
+        "resi_start": 353,
+        "resi_end": 355,
+        "loc": "O",
+        "plddt_moyen": 93.59
+      },
+      "segment_under": {
+        "index_segment": 88,
+        "param_t": 0.7073,
+        "resi_start": 319,
+        "resi_end": 321,
+        "loc": "O",
+        "plddt_moyen": 88.78
+      }
+    },
+    {
+      "id_croisement": 48,
+      "x": 5.3605,
+      "y": 28.4736,
+      "signe": 1,
+      "ecart_profondeur": 11.9135,
+      "segment_over": {
+        "index_segment": 95,
+        "param_t": 0.2591,
+        "resi_start": 351,
+        "resi_end": 353,
+        "loc": "O",
+        "plddt_moyen": 93.25
+      },
+      "segment_under": {
+        "index_segment": 90,
+        "param_t": 0.3055,
+        "resi_start": 331,
+        "resi_end": 335,
+        "loc": "O",
+        "plddt_moyen": 91.31
+      }
+    },
+    {
+      "id_croisement": 49,
+      "x": -0.7161,
+      "y": 14.9074,
+      "signe": 1,
+      "ecart_profondeur": 15.7517,
+      "segment_over": {
+        "index_segment": 98,
+        "param_t": 0.5364,
+        "resi_start": 357,
+        "resi_end": 358,
+        "loc": "O->M",
+        "plddt_moyen": 92.32
+      },
+      "segment_under": {
+        "index_segment": 166,
+        "param_t": 0.1676,
+        "resi_start": 571,
+        "resi_end": 576,
+        "loc": "M",
+        "plddt_moyen": 90.17
+      }
+    },
+    {
+      "id_croisement": 50,
+      "x": 9.0272,
+      "y": 6.0845,
+      "signe": 1,
+      "ecart_profondeur": 8.6419,
+      "segment_over": {
+        "index_segment": 100,
+        "param_t": 0.8869,
+        "resi_start": 363,
+        "resi_end": 367,
+        "loc": "M",
+        "plddt_moyen": 93.47
+      },
+      "segment_under": {
+        "index_segment": 135,
+        "param_t": 0.595,
+        "resi_start": 472,
+        "resi_end": 473,
+        "loc": "I",
+        "plddt_moyen": 88.38
+      }
+    },
+    {
+      "id_croisement": 51,
+      "x": 11.4221,
+      "y": 2.2917,
+      "signe": -1,
+      "ecart_profondeur": 16.9358,
+      "segment_over": {
+        "index_segment": 101,
+        "param_t": 0.6291,
+        "resi_start": 367,
+        "resi_end": 371,
+        "loc": "M",
+        "plddt_moyen": 94.34
+      },
+      "segment_under": {
+        "index_segment": 143,
+        "param_t": 0.8824,
+        "resi_start": 497,
+        "resi_end": 501,
+        "loc": "I",
+        "plddt_moyen": 94.99
+      }
+    },
+    {
+      "id_croisement": 52,
+      "x": 11.5911,
+      "y": 2.0113,
+      "signe": 1,
+      "ecart_profondeur": 7.8012,
+      "segment_over": {
+        "index_segment": 175,
+        "param_t": 0.5901,
+        "resi_start": 606,
+        "resi_end": 610,
+        "loc": "M",
+        "plddt_moyen": 95.55
+      },
+      "segment_under": {
+        "index_segment": 101,
+        "param_t": 0.6833,
+        "resi_start": 367,
+        "resi_end": 371,
+        "loc": "M",
+        "plddt_moyen": 94.34
+      }
+    },
+    {
+      "id_croisement": 53,
+      "x": 14.2034,
+      "y": -4.7734,
+      "signe": -1,
+      "ecart_profondeur": 10.6317,
+      "segment_over": {
+        "index_segment": 102,
+        "param_t": 0.9388,
+        "resi_start": 371,
+        "resi_end": 375,
+        "loc": "M",
+        "plddt_moyen": 92.46
+      },
+      "segment_under": {
+        "index_segment": 129,
+        "param_t": 0.0673,
+        "resi_start": 457,
+        "resi_end": 461,
+        "loc": "M",
+        "plddt_moyen": 92.3
+      }
+    },
+    {
+      "id_croisement": 54,
+      "x": 19.9614,
+      "y": -15.9415,
+      "signe": 1,
+      "ecart_profondeur": 22.0395,
+      "segment_over": {
+        "index_segment": 105,
+        "param_t": 0.9997,
+        "resi_start": 380,
+        "resi_end": 385,
+        "loc": "I",
+        "plddt_moyen": 62.92
+      },
+      "segment_under": {
+        "index_segment": 115,
+        "param_t": 0.903,
+        "resi_start": 411,
+        "resi_end": 412,
+        "loc": "I->M",
+        "plddt_moyen": 92.1
+      }
+    },
+    {
+      "id_croisement": 55,
+      "x": 13.2037,
+      "y": -27.1487,
+      "signe": -1,
+      "ecart_profondeur": 13.2244,
+      "segment_over": {
+        "index_segment": 111,
+        "param_t": 0.0306,
+        "resi_start": 398,
+        "resi_end": 399,
+        "loc": "I",
+        "plddt_moyen": 82.19
+      },
+      "segment_under": {
+        "index_segment": 114,
+        "param_t": 0.1762,
+        "resi_start": 409,
+        "resi_end": 411,
+        "loc": "I",
+        "plddt_moyen": 91.47
+      }
+    },
+    {
+      "id_croisement": 56,
+      "x": 21.2572,
+      "y": 5.4003,
+      "signe": -1,
+      "ecart_profondeur": 12.0865,
+      "segment_over": {
+        "index_segment": 126,
+        "param_t": 0.7696,
+        "resi_start": 444,
+        "resi_end": 449,
+        "loc": "M",
+        "plddt_moyen": 95.28
+      },
+      "segment_under": {
+        "index_segment": 119,
+        "param_t": 0.4294,
+        "resi_start": 425,
+        "resi_end": 429,
+        "loc": "M",
+        "plddt_moyen": 94.98
+      }
+    },
+    {
+      "id_croisement": 57,
+      "x": 9.8215,
+      "y": -6.9888,
+      "signe": -1,
+      "ecart_profondeur": 20.335,
+      "segment_over": {
+        "index_segment": 178,
+        "param_t": 0.0476,
+        "resi_start": 617,
+        "resi_end": 618,
+        "loc": "M->O",
+        "plddt_moyen": 92.77
+      },
+      "segment_under": {
+        "index_segment": 129,
+        "param_t": 0.9092,
+        "resi_start": 457,
+        "resi_end": 461,
+        "loc": "M",
+        "plddt_moyen": 92.3
+      }
+    },
+    {
+      "id_croisement": 58,
+      "x": 7.6712,
+      "y": -8.4261,
+      "signe": 1,
+      "ecart_profondeur": 10.9457,
+      "segment_over": {
+        "index_segment": 130,
+        "param_t": 0.6968,
+        "resi_start": 461,
+        "resi_end": 465,
+        "loc": "M",
+        "plddt_moyen": 91.44
+      },
+      "segment_under": {
+        "index_segment": 145,
+        "param_t": 0.8038,
+        "resi_start": 505,
+        "resi_end": 509,
+        "loc": "I",
+        "plddt_moyen": 95.35
+      }
+    },
+    {
+      "id_croisement": 59,
+      "x": 7.3442,
+      "y": -8.6597,
+      "signe": -1,
+      "ecart_profondeur": 23.2086,
+      "segment_over": {
+        "index_segment": 130,
+        "param_t": 0.8326,
+        "resi_start": 461,
+        "resi_end": 465,
+        "loc": "M",
+        "plddt_moyen": 91.44
+      },
+      "segment_under": {
+        "index_segment": 153,
+        "param_t": 0.1105,
+        "resi_start": 530,
+        "resi_end": 534,
+        "loc": "M",
+        "plddt_moyen": 96.62
+      }
+    },
+    {
+      "id_croisement": 60,
+      "x": 2.9271,
+      "y": -10.5622,
+      "signe": 1,
+      "ecart_profondeur": 15.2534,
+      "segment_over": {
+        "index_segment": 181,
+        "param_t": 0.7138,
+        "resi_start": 624,
+        "resi_end": 630,
+        "loc": "O",
+        "plddt_moyen": 88.06
+      },
+      "segment_under": {
+        "index_segment": 132,
+        "param_t": 0.3641,
+        "resi_start": 466,
+        "resi_end": 468,
+        "loc": "I",
+        "plddt_moyen": 89.12
+      }
+    },
+    {
+      "id_croisement": 61,
+      "x": 4.5384,
+      "y": -2.4538,
+      "signe": -1,
+      "ecart_profondeur": 10.2645,
+      "segment_over": {
+        "index_segment": 183,
+        "param_t": 0.0272,
+        "resi_start": 631,
+        "resi_end": 638,
+        "loc": "O",
+        "plddt_moyen": 93.21
+      },
+      "segment_under": {
+        "index_segment": 134,
+        "param_t": 0.0235,
+        "resi_start": 470,
+        "resi_end": 472,
+        "loc": "I",
+        "plddt_moyen": 86.38
+      }
+    },
+    {
+      "id_croisement": 62,
+      "x": 4.6831,
+      "y": -2.0986,
+      "signe": 1,
+      "ecart_profondeur": 23.4276,
+      "segment_over": {
+        "index_segment": 134,
+        "param_t": 0.0841,
+        "resi_start": 470,
+        "resi_end": 472,
+        "loc": "I",
+        "plddt_moyen": 86.38
+      },
+      "segment_under": {
+        "index_segment": 154,
+        "param_t": 0.333,
+        "resi_start": 534,
+        "resi_end": 538,
+        "loc": "M",
+        "plddt_moyen": 96.9
+      }
+    },
+    {
+      "id_croisement": 63,
+      "x": 11.7884,
+      "y": 9.2799,
+      "signe": 1,
+      "ecart_profondeur": 14.4142,
+      "segment_over": {
+        "index_segment": 174,
+        "param_t": 0.3783,
+        "resi_start": 602,
+        "resi_end": 606,
+        "loc": "M",
+        "plddt_moyen": 94.97
+      },
+      "segment_under": {
+        "index_segment": 136,
+        "param_t": 0.3055,
+        "resi_start": 473,
+        "resi_end": 478,
+        "loc": "I",
+        "plddt_moyen": 92.79
+      }
+    },
+    {
+      "id_croisement": 64,
+      "x": 13.1193,
+      "y": 10.5969,
+      "signe": -1,
+      "ecart_profondeur": 8.2988,
+      "segment_over": {
+        "index_segment": 136,
+        "param_t": 0.6201,
+        "resi_start": 473,
+        "resi_end": 478,
+        "loc": "I",
+        "plddt_moyen": 92.79
+      },
+      "segment_under": {
+        "index_segment": 142,
+        "param_t": 0.4161,
+        "resi_start": 493,
+        "resi_end": 497,
+        "loc": "I",
+        "plddt_moyen": 95.28
+      }
+    },
+    {
+      "id_croisement": 65,
+      "x": 11.7471,
+      "y": 3.3312,
+      "signe": -1,
+      "ecart_profondeur": 24.3018,
+      "segment_over": {
+        "index_segment": 175,
+        "param_t": 0.3698,
+        "resi_start": 606,
+        "resi_end": 610,
+        "loc": "M",
+        "plddt_moyen": 95.55
+      },
+      "segment_under": {
+        "index_segment": 143,
+        "param_t": 0.6942,
+        "resi_start": 497,
+        "resi_end": 501,
+        "loc": "I",
+        "plddt_moyen": 94.99
+      }
+    },
+    {
+      "id_croisement": 66,
+      "x": 7.4679,
+      "y": -8.9788,
+      "signe": -1,
+      "ecart_profondeur": 12.0906,
+      "segment_over": {
+        "index_segment": 145,
+        "param_t": 0.9044,
+        "resi_start": 505,
+        "resi_end": 509,
+        "loc": "I",
+        "plddt_moyen": 95.35
+      },
+      "segment_under": {
+        "index_segment": 153,
+        "param_t": 0.0506,
+        "resi_start": 530,
+        "resi_end": 534,
+        "loc": "M",
+        "plddt_moyen": 96.62
+      }
+    },
+    {
+      "id_croisement": 67,
+      "x": 6.0227,
+      "y": -12.869,
+      "signe": 1,
+      "ecart_profondeur": 33.4776,
+      "segment_over": {
+        "index_segment": 180,
+        "param_t": 0.4115,
+        "resi_start": 622,
+        "resi_end": 624,
+        "loc": "O",
+        "plddt_moyen": 89.81
+      },
+      "segment_under": {
+        "index_segment": 146,
+        "param_t": 0.5997,
+        "resi_start": 509,
+        "resi_end": 513,
+        "loc": "I",
+        "plddt_moyen": 95.73
+      }
+    },
+    {
+      "id_croisement": 68,
+      "x": 8.64,
+      "y": -12.8236,
+      "signe": -1,
+      "ecart_profondeur": 45.965,
+      "segment_over": {
+        "index_segment": 180,
+        "param_t": 0.0342,
+        "resi_start": 622,
+        "resi_end": 624,
+        "loc": "O",
+        "plddt_moyen": 89.81
+      },
+      "segment_under": {
+        "index_segment": 152,
+        "param_t": 0.3648,
+        "resi_start": 525,
+        "resi_end": 530,
+        "loc": "M",
+        "plddt_moyen": 96.29
+      }
+    },
+    {
+      "id_croisement": 69,
+      "x": 0.961,
+      "y": 5.6222,
+      "signe": 1,
+      "ecart_profondeur": 28.0419,
+      "segment_over": {
+        "index_segment": 184,
+        "param_t": 0.8953,
+        "resi_start": 638,
+        "resi_end": 640,
+        "loc": "O",
+        "plddt_moyen": 89.8
+      },
+      "segment_under": {
+        "index_segment": 155,
+        "param_t": 0.7786,
+        "resi_start": 538,
+        "resi_end": 542,
+        "loc": "M",
+        "plddt_moyen": 96.07
+      }
+    },
+    {
+      "id_croisement": 70,
+      "x": 0.6558,
+      "y": 6.2215,
+      "signe": -1,
+      "ecart_profondeur": 27.4232,
+      "segment_over": {
+        "index_segment": 185,
+        "param_t": 0.0555,
+        "resi_start": 640,
+        "resi_end": 642,
+        "loc": "O",
+        "plddt_moyen": 87.84
+      },
+      "segment_under": {
+        "index_segment": 155,
+        "param_t": 0.8933,
+        "resi_start": 538,
+        "resi_end": 542,
+        "loc": "M",
+        "plddt_moyen": 96.07
+      }
+    },
+    {
+      "id_croisement": 71,
+      "x": -3.5242,
+      "y": 14.2282,
+      "signe": 1,
+      "ecart_profondeur": 16.8671,
+      "segment_over": {
+        "index_segment": 165,
+        "param_t": 0.5533,
+        "resi_start": 570,
+        "resi_end": 571,
+        "loc": "O->M",
+        "plddt_moyen": 85.17
+      },
+      "segment_under": {
+        "index_segment": 157,
+        "param_t": 0.8968,
+        "resi_start": 546,
+        "resi_end": 547,
+        "loc": "M->O",
+        "plddt_moyen": 93.29
+      }
+    },
+    {
+      "id_croisement": 72,
+      "x": -15.8687,
+      "y": 23.1376,
+      "signe": 1,
+      "ecart_profondeur": 20.0313,
+      "segment_over": {
+        "index_segment": 209,
+        "param_t": 0.6378,
+        "resi_start": 718,
+        "resi_end": 722,
+        "loc": "O",
+        "plddt_moyen": 87.37
+      },
+      "segment_under": {
+        "index_segment": 161,
+        "param_t": 0.892,
+        "resi_start": 558,
+        "resi_end": 562,
+        "loc": "O",
+        "plddt_moyen": 79.38
+      }
+    },
+    {
+      "id_croisement": 73,
+      "x": -16.4807,
+      "y": 22.7571,
+      "signe": -1,
+      "ecart_profondeur": 20.008,
+      "segment_over": {
+        "index_segment": 209,
+        "param_t": 0.5411,
+        "resi_start": 718,
+        "resi_end": 722,
+        "loc": "O",
+        "plddt_moyen": 87.37
+      },
+      "segment_under": {
+        "index_segment": 162,
+        "param_t": 0.0512,
+        "resi_start": 562,
+        "resi_end": 566,
+        "loc": "O",
+        "plddt_moyen": 76.34
+      }
+    },
+    {
+      "id_croisement": 74,
+      "x": 9.2399,
+      "y": 20.2165,
+      "signe": 1,
+      "ecart_profondeur": 15.1121,
+      "segment_over": {
+        "index_segment": 172,
+        "param_t": 0.7975,
+        "resi_start": 596,
+        "resi_end": 597,
+        "loc": "I->M",
+        "plddt_moyen": 90.09
+      },
+      "segment_under": {
+        "index_segment": 168,
+        "param_t": 0.2486,
+        "resi_start": 580,
+        "resi_end": 586,
+        "loc": "M",
+        "plddt_moyen": 94.1
+      }
+    },
+    {
+      "id_croisement": 75,
+      "x": 12.3657,
+      "y": 22.2143,
+      "signe": -1,
+      "ecart_profondeur": 7.6836,
+      "segment_over": {
+        "index_segment": 171,
+        "param_t": 0.0087,
+        "resi_start": 592,
+        "resi_end": 596,
+        "loc": "I",
+        "plddt_moyen": 90.13
+      },
+      "segment_under": {
+        "index_segment": 169,
+        "param_t": 0.2544,
+        "resi_start": 586,
+        "resi_end": 587,
+        "loc": "M->I",
+        "plddt_moyen": 93.89
+      }
+    },
+    {
+      "id_croisement": 76,
+      "x": -13.6128,
+      "y": -12.1002,
+      "signe": -1,
+      "ecart_profondeur": 15.6912,
+      "segment_over": {
+        "index_segment": 191,
+        "param_t": 0.6057,
+        "resi_start": 658,
+        "resi_end": 664,
+        "loc": "M",
+        "plddt_moyen": 92.66
+      },
+      "segment_under": {
+        "index_segment": 197,
+        "param_t": 0.3178,
+        "resi_start": 678,
+        "resi_end": 683,
+        "loc": "M",
+        "plddt_moyen": 92.72
+      }
+    },
+    {
+      "id_croisement": 77,
+      "x": -21.4668,
+      "y": 12.9191,
+      "signe": 1,
+      "ecart_profondeur": 17.8916,
+      "segment_over": {
+        "index_segment": 206,
+        "param_t": 0.9067,
+        "resi_start": 710,
+        "resi_end": 714,
+        "loc": "O",
+        "plddt_moyen": 70.19
+      },
+      "segment_under": {
+        "index_segment": 203,
+        "param_t": 0.9399,
+        "resi_start": 700,
+        "resi_end": 702,
+        "loc": "O",
+        "plddt_moyen": 71.81
+      }
+    },
+    {
+      "id_croisement": 78,
+      "x": -22.771,
+      "y": 12.8419,
+      "signe": -1,
+      "ecart_profondeur": 116.872,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.7468,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 204,
+        "param_t": 0.3065,
+        "resi_start": 702,
+        "resi_end": 704,
+        "loc": "O",
+        "plddt_moyen": 72.34
+      }
+    },
+    {
+      "id_croisement": 79,
+      "x": -22.7442,
+      "y": 12.6069,
+      "signe": 1,
+      "ecart_profondeur": 101.9563,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.7486,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 206,
+        "param_t": 0.6318,
+        "resi_start": 710,
+        "resi_end": 714,
+        "loc": "O",
+        "plddt_moyen": 70.19
+      }
+    },
+    {
+      "id_croisement": 80,
+      "x": -23.0396,
+      "y": 15.1938,
+      "signe": -1,
+      "ecart_profondeur": 95.1599,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.729,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 207,
+        "param_t": 0.9033,
+        "resi_start": 714,
+        "resi_end": 716,
+        "loc": "O",
+        "plddt_moyen": 68.38
+      }
+    },
+    {
+      "id_croisement": 81,
+      "x": -23.0944,
+      "y": 15.6743,
+      "signe": 1,
+      "ecart_profondeur": 94.524,
+      "segment_over": {
+        "index_segment": 216,
+        "param_t": 0.7253,
+        "resi_start": -1,
+        "resi_end": -2,
+        "loc": "FERMETURE",
+        "plddt_moyen": 100.0
+      },
+      "segment_under": {
+        "index_segment": 208,
+        "param_t": 0.0477,
+        "resi_start": 716,
+        "resi_end": 718,
+        "loc": "O",
+        "plddt_moyen": 79.31
+      }
+    }
+  ]
+}
