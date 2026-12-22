@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Documentation générée automatiquement par Doxygen
+docs/
+docs_src/
+docs_doxygen.zip
+
+# Bases lourdes & fichiers de données massifs
+swissprot.tgz
+AlphaKnot.tsv
+cache_bases_reference.pkl
+Figures_Export/
+PDB_files/*.pdb
+Projeté_2D/*_projection2D.json
+
+# Exceptions : conserver un exemple prêt à tester + les tableaux bilan TSV
+!PDB_files/*Q57556*.pdb
+!Projeté_2D/Q57556_projection2D.json
+!Projeté_2D/*.tsv
