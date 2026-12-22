@@ -19,7 +19,7 @@ Le projet porte sur la **caractérisation topologique des nœuds dans les proté
 * **En local** : ouvrir les notebooks depuis la racine du projet (ou renseigner `DOSSIER_LOCAL`), puis installer les dépendances via `pip install -r requirements.txt` (`numpy` uniquement pour les deux notebooks cœurs ; `matplotlib` et `py3Dmol` pour `fonctions_facultatives.ipynb`).
 
 ## Notes techniques pour la reprise
-* **Bases de référence** : `cache_bases_reference.pkl` contient les catalogues CCTOP et AlphaKnot et suffit pour exécuter le pipeline hors-ligne sans `swissprot.tgz`.
+* **Bases de référence** : `cache_bases_reference.pkl` est téléchargeable à ce lien-ci : https://github.com/TheBaba974/pseudo-classification-proteines-tm-knot/releases/tag/v1.0.0
 * **Garde-fou pLDDT** : si la coupe des extrémités désordonnées (`pLDDT < 50`) modifie le nœud global 3D, elle est automatiquement annulée (`annuler_troncature_si_noeud_modifie = True`) et tracée dans le JSON.
 * **Profil strict TM** : conserver `inclinaison_max_tm_deg = 0.0` dans `Traitement_PDB.ipynb` afin de préserver l'alignement sur Z requis par le découpage `O / M / I`, la reconstruction 3D du doublet et les rotations multi-angles.
 * **Tables d'identification** : les tables Alexander et Jones reconnaissent les nœuds premiers jusqu'à 6 croisements ainsi que le nœud composé `3_1#3_1` (au-delà, le déterminant `det=k` est renvoyé).
