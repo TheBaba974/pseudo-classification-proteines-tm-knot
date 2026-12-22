@@ -1,0 +1,28 @@
+PROJECT_NAME           = "Analyse Topologique de Protéines Transmembranaires"
+PROJECT_BRIEF          = "Pipeline 3D -> 2D -> Nœud libre, Doublet canonique 3D, Polynômes de Kauffman & Comparaison Chemins 1/2"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = French
+
+INPUT                  = README.md docs_src
+USE_MDFILE_AS_MAINPAGE = README.md
+MARKDOWN_SUPPORT       = YES
+FILE_PATTERNS          = *.py
+RECURSIVE              = NO
+
+OPTIMIZE_OUTPUT_JAVA   = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+QUIET                  = YES
+WARNINGS               = YES
